@@ -1405,6 +1405,149 @@
     body.emdia-imprimindo #rel { position:absolute; left:0; top:0; width:100%; border:0; background:#fff; }
     body.emdia-imprimindo #rel, body.emdia-imprimindo #rel * { color:#111 !important; }
   }
+
+  /* --- Brada Em Dia: visual --- */
+  #emdiaRoot .emdia-topo { align-items:flex-end; margin-bottom:14px; gap:14px; }
+  #emdiaRoot .emd-titulo { margin:0 0 4px; color:var(--brand); font-size:24px; }
+  #emdiaRoot .emd-linha-sub { display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:13.5px; color:var(--ink-soft); }
+  #emdiaRoot .emd-envio { display:inline-flex; align-items:center; gap:6px; font-size:12.5px; padding:3px 10px; border-radius:99px; background:var(--surface-sunken); border:1px solid var(--border); color:var(--ink-soft); }
+  #emdiaRoot .emd-envio.aberto { background:var(--good-soft); border-color:var(--good); color:var(--good); }
+  #emdiaRoot .emd-envio b { color:inherit; }
+  #emdiaRoot .emd-ponto { width:7px; height:7px; border-radius:50%; background:currentColor; }
+  #emdiaRoot .emd-mes { display:flex; align-items:center; gap:8px; }
+  #emdiaRoot .emd-mes label { margin:0; font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-faint); }
+  #emdiaRoot .emd-mes select { width:auto; min-width:110px; font-weight:600; }
+  #emdiaRoot .emd-papel { font-size:12px; font-weight:700; padding:4px 10px; border-radius:99px; background:var(--gold-soft); color:var(--gold); }
+  #emdiaRoot .emdia-sub { gap:2px; padding:4px; border:1px solid var(--border); border-radius:12px; background:var(--surface); width:fit-content; max-width:100%; margin-bottom:18px; }
+  #emdiaRoot .emdia-sub button { padding:7px 14px; font-size:14px; font-weight:500; }
+  #emdiaRoot .emdia-sub button:hover { color:var(--ink); background:var(--surface-sunken); }
+  #emdiaRoot .emdia-sub button.on, #emdiaRoot .emdia-sub button.on:hover { background:var(--brand); color:var(--brand-ink); font-weight:600; }
+  #emdiaRoot .card { box-shadow:var(--shadow); }
+  #emdiaRoot h3 { font-family:"Fraunces", ui-serif, Georgia, serif; }
+
+  #emdiaRoot .emd-kpis { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; margin-bottom:10px; }
+  #emdiaRoot .emd-kpi { display:flex; flex-direction:column; gap:2px; text-align:left; font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow); cursor:pointer; position:relative; transition:border-color .15s, transform .15s; }
+  #emdiaRoot .emd-kpi:hover { border-color:var(--brand); transform:translateY(-1px); }
+  #emdiaRoot .emd-kpi.on { border-color:currentColor; box-shadow:0 0 0 1px currentColor, var(--shadow); }
+  #emdiaRoot .emd-kpi.neutro.on { border-color:var(--border); box-shadow:var(--shadow); }
+  #emdiaRoot .emd-kpi.ok { color:var(--good); } #emdiaRoot .emd-kpi.warn { color:var(--warn); } #emdiaRoot .emd-kpi.danger { color:var(--danger); } #emdiaRoot .emd-kpi.neutro { color:var(--ink); }
+  #emdiaRoot .emd-kpi-rot { font-size:11.5px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-soft); }
+  #emdiaRoot .emd-kpi-num { font-family:"IBM Plex Mono", ui-monospace, monospace; font-size:30px; font-weight:600; line-height:1.15; color:inherit; }
+  #emdiaRoot .emd-kpi-sub { font-size:12.5px; color:var(--ink-soft); }
+  #emdiaRoot .emd-kpi-sub b { color:var(--ink); font-weight:600; }
+  #emdiaRoot .emd-progresso { display:flex; height:8px; border-radius:99px; overflow:hidden; background:var(--surface-sunken); margin:4px 0 18px; }
+  #emdiaRoot .emd-progresso span { display:block; height:100%; }
+  #emdiaRoot .emd-progresso .ok { background:var(--good); } #emdiaRoot .emd-progresso .warn { background:var(--warn); } #emdiaRoot .emd-progresso .danger { background:var(--danger); }
+
+  #emdiaRoot .emd-filtros { display:flex; gap:10px; margin-bottom:14px; flex-wrap:wrap; }
+  #emdiaRoot .emd-filtros input { flex:1 1 260px; width:auto; }
+  #emdiaRoot .emd-filtros select { flex:0 0 auto; width:auto; min-width:200px; }
+
+  #emdiaRoot .emd-grade { display:grid; grid-template-columns:repeat(auto-fill, minmax(290px, 1fr)); gap:12px; }
+  #emdiaRoot .emd-card { display:flex; flex-direction:column; gap:8px; text-align:left; font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 16px 12px; box-shadow:var(--shadow); cursor:pointer; position:relative; overflow:hidden; transition:border-color .15s, transform .15s; }
+  #emdiaRoot .emd-card:hover { border-color:var(--brand); transform:translateY(-1px); }
+  #emdiaRoot .emd-card-topo { display:flex; align-items:flex-start; justify-content:space-between; gap:10px; }
+  #emdiaRoot .emd-card-nome { font-weight:700; font-size:15px; line-height:1.3; }
+  #emdiaRoot .emd-card-lei { font-size:12.5px; color:var(--ink-faint); margin-top:-4px; }
+  #emdiaRoot .emd-card-barra { display:flex; align-items:center; gap:10px; }
+  #emdiaRoot .emd-card-barra .bar-track { flex:1; }
+  #emdiaRoot .emd-card-barra .num { font-size:12px; color:var(--ink-soft); white-space:nowrap; }
+  #emdiaRoot .emd-card-pe { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-top:8px; border-top:1px dashed var(--border); font-size:12.5px; }
+  #emdiaRoot .emd-pmo { display:inline-flex; align-items:center; gap:7px; color:var(--ink-soft); min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+  #emdiaRoot .emd-av { flex:0 0 auto; display:inline-grid; place-items:center; width:22px; height:22px; border-radius:50%; background:var(--gold-soft); color:var(--gold); font-size:10px; font-weight:700; }
+  #emdiaRoot .emd-gasto { font-weight:600; color:var(--ink); white-space:nowrap; }
+  #emdiaRoot .emd-gasto.falta { color:var(--danger); font-weight:600; }
+  #emdiaRoot .emd-desvio { font-size:12px; font-weight:600; color:var(--warn); background:var(--warn-soft); border-radius:8px; padding:4px 8px; width:fit-content; }
+  #emdiaRoot .emd-vazio { padding:30px; text-align:center; color:var(--ink-faint); border:1px dashed var(--border); border-radius:12px; }
+
+  #emdiaRoot .barra h2 { font-family:"Fraunces", ui-serif, Georgia, serif; color:var(--brand); }
+
+  /* prazo */
+  #emdiaRoot .emd-envio.aberto.warn { background:var(--warn-soft); border-color:var(--warn); color:var(--warn); }
+  #emdiaRoot .emd-envio.aberto.danger { background:var(--danger-soft); border-color:var(--danger); color:var(--danger); }
+  #emdiaRoot .emd-alerta-prazo { display:flex; gap:6px; align-items:center; flex-wrap:wrap; padding:10px 14px; border-radius:10px; margin-bottom:14px; font-size:14px; border:1px solid var(--warn); background:var(--warn-soft); color:var(--ink); }
+  #emdiaRoot .emd-alerta-prazo.danger { border-color:var(--danger); background:var(--danger-soft); }
+  #emdiaRoot .emd-alerta-prazo b { color:inherit; }
+  #emdiaRoot .emd-card.urgente.danger { border-color:var(--danger); }
+  #emdiaRoot .emd-card.urgente.warn { border-color:var(--warn); }
+  #emdiaRoot .emd-prazo-card { font-size:11.5px; font-weight:700; color:var(--danger); white-space:nowrap; }
+  #emdiaRoot .emd-cobrar { font-size:12px; font-weight:700; color:var(--brand); text-decoration:none; padding:3px 9px; border:1px solid var(--brand); border-radius:99px; white-space:nowrap; background:var(--surface); }
+  #emdiaRoot .emd-cobrar:hover { background:var(--brand); color:var(--brand-ink); }
+  /* rodapé do cartão: histórico + prazo + cobrar */
+  #emdiaRoot .emd-card-rodape { display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:space-between; }
+  #emdiaRoot .emd-card-rodape:empty { display:none; }
+  #emdiaRoot .emd-hist { display:inline-flex; align-items:center; gap:4px; }
+  #emdiaRoot .emd-dot { width:10px; height:10px; border-radius:50%; background:var(--surface-sunken); border:1px solid var(--border); }
+  #emdiaRoot .emd-dot.ok { background:var(--good); border-color:var(--good); } #emdiaRoot .emd-dot.warn { background:var(--warn); border-color:var(--warn); } #emdiaRoot .emd-dot.danger { background:var(--danger); border-color:var(--danger); }
+  #emdiaRoot .emd-dot.atual { outline:2px solid var(--ink-faint); outline-offset:1px; }
+  #emdiaRoot .emd-hist-rot { font-size:11px; color:var(--ink-faint); margin-left:4px; }
+  #emdiaRoot .emd-difere { font-size:12px; color:var(--warn); background:var(--warn-soft); border-radius:8px; padding:4px 8px; }
+  #emdiaRoot .emd-difere b { color:inherit; }
+  /* por PMO */
+  #emdiaRoot .emd-bloco { background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow); margin-bottom:14px; }
+  #emdiaRoot .emd-bloco > summary { list-style:none; display:flex; align-items:baseline; gap:10px; padding:12px 16px; cursor:pointer; color:var(--ink); font-weight:700; }
+  #emdiaRoot .emd-bloco > summary::-webkit-details-marker { display:none; }
+  #emdiaRoot .emd-bloco > summary .emd-bloco-sub { font-weight:400; font-size:13px; color:var(--ink-faint); flex:1; }
+  #emdiaRoot .emd-bloco > summary .chev { color:var(--ink-faint); transition:transform .15s; }
+  #emdiaRoot .emd-bloco:not([open]) > summary .chev { transform:rotate(-90deg); }
+  #emdiaRoot .emd-pmos { padding:0 16px 10px; }
+  #emdiaRoot .emd-pmo-linha { display:grid; grid-template-columns:minmax(150px, 210px) 1fr auto auto auto; align-items:center; gap:14px; padding:8px 0; border-top:1px solid var(--border); }
+  #emdiaRoot .emd-pmo-nome { display:inline-flex; align-items:center; gap:8px; background:none; border:0; padding:0; font:inherit; font-weight:600; color:var(--ink); cursor:pointer; text-align:left; }
+  #emdiaRoot .emd-pmo-nome:hover { color:var(--brand); }
+  #emdiaRoot .emd-pmo-barra { display:flex; height:8px; border-radius:99px; overflow:hidden; background:var(--surface-sunken); }
+  #emdiaRoot .emd-pmo-barra span { display:block; height:100%; }
+  #emdiaRoot .emd-pmo-barra .ok { background:var(--good); } #emdiaRoot .emd-pmo-barra .warn { background:var(--warn); } #emdiaRoot .emd-pmo-barra .danger { background:var(--danger); }
+  #emdiaRoot .emd-pmo-num { font-size:12.5px; color:var(--ink-soft); white-space:nowrap; }
+  #emdiaRoot .emd-pmo-num b { color:var(--ink); }
+  #emdiaRoot .emd-pmo-falta { display:flex; gap:6px; justify-content:flex-end; min-width:150px; }
+  /* tela de preenchimento */
+  #emdiaRoot .emd-chips { display:flex; flex-wrap:wrap; gap:6px; }
+  #emdiaRoot .emd-chips .proj-meta-pill { padding:3px 10px; border-radius:99px; }
+  #emdiaRoot .emd-prog-card { display:flex; flex-direction:column; gap:10px; }
+  #emdiaRoot .emd-prog-topo { display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; font-size:15px; color:var(--ink); }
+  #emdiaRoot .emd-prog-card .bar-track { height:8px; }
+  #emdiaRoot .emd-prog-falta { display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:13px; }
+  #emdiaRoot .emd-falta-tag { font-size:12px; padding:2px 9px; border-radius:99px; background:var(--danger-soft); color:var(--danger); font-weight:600; }
+  #emdiaRoot .emd-tudo-ok { color:var(--good); font-weight:700; }
+  #emdiaRoot .emd-itens-cab { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:6px; }
+  #emdiaRoot button.emd-mini { padding:5px 12px; font-size:13px; }
+  #emdiaRoot .item { padding:0 14px; border:1px solid var(--border); border-radius:10px; margin-top:10px; background:var(--surface); }
+  #emdiaRoot .item:first-of-type { border-top:1px solid var(--border); }
+  #emdiaRoot .item > :last-child { margin-bottom:14px; }
+  #emdiaRoot .item.fechado > :not(.item-cab) { display:none !important; }
+  #emdiaRoot .item-cab { display:flex; align-items:center; gap:10px; padding:12px 14px; margin:0 -14px; cursor:pointer; border-radius:10px; }
+  #emdiaRoot .item-cab:hover { background:var(--surface-sunken); }
+  #emdiaRoot .item-cab h4 { margin:0; flex:1; font-size:15px; }
+  #emdiaRoot .item-cab .chev { color:var(--ink-faint); transition:transform .15s; }
+  #emdiaRoot .item.fechado .item-cab .chev { transform:rotate(-90deg); }
+  #emdiaRoot .item:not(.fechado) { border-color:var(--brand); }
+  #emdiaRoot .item:not(.fechado) .item-cab { border-bottom:1px solid var(--border); border-radius:10px 10px 0 0; margin-bottom:8px; }
+  #emdiaRoot .item.fechado > .item-cab:last-child, #emdiaRoot .item.fechado > :last-child { margin-bottom:0; }
+  #emdiaRoot .emd-salvar-barra { position:sticky; bottom:12px; z-index:4; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 12px 10px 16px; margin-top:8px; background:var(--surface); border:1px solid var(--border); border-radius:12px; box-shadow:var(--shadow), 0 -2px 18px rgba(0,0,0,.06); font-size:13.5px; color:var(--ink-soft); }
+  /* celular */
+  @media (max-width: 700px) {
+    #emdiaRoot .emdia-topo { flex-direction:column; align-items:stretch; }
+    #emdiaRoot .emdia-topo .esp { display:none; }
+    #emdiaRoot .emd-mes { justify-content:space-between; }
+    #emdiaRoot .emd-mes select { flex:1; }
+    #emdiaRoot .emd-papel { align-self:flex-start; }
+    #emdiaRoot .emdia-sub { flex-wrap:nowrap; overflow-x:auto; width:100%; }
+    #emdiaRoot .emdia-sub button { white-space:nowrap; flex:0 0 auto; }
+    #emdiaRoot .emd-kpis { gap:8px; }
+    #emdiaRoot .emd-kpi { padding:10px 12px; }
+    #emdiaRoot .emd-kpi-num { font-size:24px; }
+    #emdiaRoot .emd-grade { grid-template-columns:1fr; }
+    #emdiaRoot .emd-pmo-linha { grid-template-columns:1fr auto; gap:6px 10px; }
+    #emdiaRoot .emd-pmo-barra { grid-column:1 / -1; order:3; }
+    #emdiaRoot .emd-pmo-falta { min-width:0; justify-content:flex-start; }
+    #emdiaRoot .emd-filtros select { flex:1 1 100%; }
+    #emdiaRoot .barra h2 { flex:1 1 100%; order:-1; font-size:18px; }
+    #emdiaRoot .barra button { flex:1 1 auto; }
+    #emdiaRoot .linha > * { min-width:100%; }
+    #emdiaRoot .emd-salvar-barra { bottom:8px; }
+    #emdiaRoot .emd-salvar-barra span { font-size:12.5px; }
+  }
+  @media (max-width: 900px) { #emdiaRoot .emd-kpis { grid-template-columns:repeat(2, minmax(0,1fr)); } }
 </style>
 </head>
 <body>
@@ -2184,47 +2327,214 @@ async function carregarBase() {
 // ---------------- estrutura ----------------
 
 // ---------------- situação do mês por projeto ----------------
-async function situacaoDoMes(mes, projIds) {
-  const [itens, regsMes, conclAntes, gastos] = await Promise.all([
+// situação de cada projeto em vários meses de uma vez (para o mês escolhido e o histórico)
+async function situacaoMeses(meses, projIds) {
+  if (!meses.length || !projIds.length) return {};
+  const minMes = meses[0], maxMes = meses[meses.length - 1];
+  const [itens, regsJanela, conclAntes, gastos] = await Promise.all([
     q(sb.from('emdia_itens').select('id,projeto_id').eq('ativo', true).in('projeto_id', projIds)),
-    q(sb.from('emdia_registros_mensais').select('projeto_id,item_id,status').eq('mes', mes).in('projeto_id', projIds)),
-    q(sb.from('emdia_registros_mensais').select('projeto_id,item_id,mes').eq('status', 'Concluído').lt('mes', mes).in('projeto_id', projIds)),
-    q(sb.from('emdia_gastos').select('projeto_id,gasto_acumulado').eq('mes', mes).in('projeto_id', projIds)),
+    q(sb.from('emdia_registros_mensais').select('projeto_id,item_id,status,mes').gte('mes', minMes).lte('mes', maxMes).in('projeto_id', projIds)),
+    q(sb.from('emdia_registros_mensais').select('projeto_id,item_id,mes').eq('status', 'Concluído').lt('mes', minMes).in('projeto_id', projIds)),
+    q(sb.from('emdia_gastos').select('projeto_id,gasto_acumulado,mes').gte('mes', minMes).lte('mes', maxMes).in('projeto_id', projIds)),
   ]);
-  const concl = new Set(conclAntes.map(r => r.item_id));
   const out = {};
-  for (const p of projIds) {
-    const pend = itens.filter(i => i.projeto_id === p && !concl.has(i.id));
-    const regs = regsMes.filter(r => r.projeto_id === p);
-    const feitos = pend.filter(i => regs.some(r => r.item_id === i.id)).length;
-    const gasto = gastos.find(g => g.projeto_id === p);
-    const desvios = regs.filter(r => r.status === 'Com desvio').length;
-    let st = 'Pendente';
-    if (feitos === pend.length && gasto) st = 'Enviado'; else if (feitos > 0 || gasto) st = 'Parcial';
-    out[p] = { total: pend.length, feitos, gasto: gasto ? gasto.gasto_acumulado : null, desvios, st };
+  for (const mes of meses) {
+    const concl = new Set(conclAntes.map(r => r.item_id));
+    regsJanela.forEach(r => { if (r.status === 'Concluído' && r.mes < mes) concl.add(r.item_id); });
+    out[mes] = {};
+    for (const p of projIds) {
+      const pend = itens.filter(i => i.projeto_id === p && !concl.has(i.id));
+      const regs = regsJanela.filter(r => r.projeto_id === p && r.mes === mes);
+      const feitos = pend.filter(i => regs.some(r => r.item_id === i.id)).length;
+      const gasto = gastos.find(g => g.projeto_id === p && g.mes === mes);
+      const desvios = regs.filter(r => r.status === 'Com desvio').length;
+      let st = 'Pendente';
+      if (feitos === pend.length && gasto) st = 'Enviado'; else if (feitos > 0 || gasto) st = 'Parcial';
+      out[mes][p] = { total: pend.length, feitos, gasto: gasto ? gasto.gasto_acumulado : null, desvios, st };
+    }
   }
   return out;
 }
+async function situacaoDoMes(mes, projIds) { return (await situacaoMeses([mes], projIds))[mes] || {}; }
+
+// prazo de envio do mês: dias que faltam (negativo = já passou)
+function prazoInfo(mes) {
+  const m = S.meses.find(x => x.mes === mes);
+  if (!m || !m.prazo_envio) return null;
+  const hoje = new Date(hojeISO() + 'T12:00:00'), prazo = new Date(m.prazo_envio + 'T12:00:00');
+  const dias = Math.round((prazo - hoje) / 86400000);
+  const aberto = mes === S.mesAberto;
+  let texto, nivel;
+  if (dias < 0) { texto = `prazo encerrado em ${dataBR(m.prazo_envio)}`; nivel = 'fim'; }
+  else if (dias === 0) { texto = 'prazo vence hoje'; nivel = 'danger'; }
+  else if (dias === 1) { texto = 'falta 1 dia'; nivel = 'danger'; }
+  else { texto = `faltam ${dias} dias`; nivel = dias <= 3 ? 'warn' : 'ok'; }
+  return { dias, texto, nivel, aberto, prazo: m.prazo_envio };
+}
+
+const LINK_SISTEMA = 'https://larareginattocs-svg.github.io/painel-financeiro/';
+// rascunho de e-mail de cobrança para a PMO (abre no programa de e-mail; quem envia é a pessoa)
+function linkCobranca(pmoNome, projs, sit) {
+  const emails = [...new Set(projs.map(p => p.email_pmo).filter(Boolean))];
+  const cc = [...new Set(projs.map(p => p.email_apoio).filter(Boolean))];
+  const pz = prazoInfo(S.mes);
+  const nome = String(pmoNome || '').split(/\s+/)[0] || 'tudo bem';
+  const linhas = projs.map(p => {
+    const s = sit[p.id];
+    const falta = [];
+    if (s.feitos < s.total) falta.push(`${s.total - s.feitos} de ${s.total} ${s.total === 1 ? 'item' : 'itens'}`);
+    if (s.gasto == null) falta.push('gasto do mês');
+    return `- ${p.nome}: falta ${falta.join(' e ')}`;
+  });
+  const assunto = `Brada Em Dia: prestação de ${rotulo(S.mes)}${pz ? ` (prazo ${dataBR(pz.prazo)})` : ''}`;
+  const corpo = `Oi, ${nome}!\n\nPassando para lembrar da prestação mensal de ${rotulo(S.mes)} no Brada Em Dia${pz ? `. O prazo é ${dataBR(pz.prazo)}` : ''}.\n\nAinda falta:\n${linhas.join('\n')}\n\nQualquer dúvida, me chama.\n\nAcesse o sistema (aba Brada Em Dia): ${LINK_SISTEMA}`;
+  return `mailto:${emails.map(encodeURIComponent).join(',')}?${cc.length ? 'cc=' + cc.map(encodeURIComponent).join(',') + '&' : ''}subject=${encodeURIComponent(assunto)}&body=${encodeURIComponent(corpo)}`;
+}
+
+const clsStatus = st => !st ? 'danger' : st === 'Com desvio' ? 'warn' : st === 'Não iniciado' ? 'neutral' : 'ok';
 const badge = st => `<span class="badge ${st === 'Enviado' ? 'b-ok' : st === 'Parcial' ? 'b-parcial' : st === 'Pendente' ? 'b-pend' : 'b-neutro'}">${esc(st)}</span>`;
 
 async function telaProjetos() {
   const c = $('#emdia-conteudo');
   if (!S.projetos.length) { c.innerHTML = mostrarAviso() + `<div class="aviso">Nenhum projeto liberado para você ainda.${ehOperacao() ? ' Use "Importar planilha" para trazer os projetos do AppSheet.' : ''}</div>`; return; }
-  const sit = await situacaoDoMes(S.mes, S.projetos.map(p => p.id));
+  const ids = S.projetos.map(p => p.id);
+  const iMes = S.meses.findIndex(m => m.mes === S.mes);
+  const janela = S.meses.slice(Math.max(0, iMes - 11), iMes + 1).map(m => m.mes);
+  const todas = await situacaoMeses(janela, ids);
+  const sit = todas[S.mes] || {};
   const cont = { Enviado:0, Parcial:0, Pendente:0 };
   Object.values(sit).forEach(s => cont[s.st]++);
+  const total = S.projetos.length;
+  const pct = n => total ? Math.round(n / total * 100) : 0;
+  const somaGasto = Object.values(sit).reduce((a, s) => a + (Number(s.gasto) || 0), 0);
+  const pmos = [...new Set(S.projetos.map(p => p.pmo_nome).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+  const verPmo = !['PMO','Apoio'].includes(S.papel) && pmos.length > 1;
+  const pz = prazoInfo(S.mes);
+  const urgente = pz && pz.aberto && pz.dias >= 0 && pz.dias <= 3;
+  const cls = st => st === 'Enviado' ? 'ok' : st === 'Parcial' ? 'warn' : 'danger';
+  const iniciais = n => String(n || '?').split(/\s+/).filter(Boolean).slice(0, 2).map(x => x[0].toUpperCase()).join('');
+  if (!S.filtroSt) S.filtroSt = 'todos';
+  const tile = (k, titulo, valor, sub, klass) => `
+    <button type="button" class="emd-kpi ${klass} ${S.filtroSt === k ? 'on' : ''}" data-filtro="${k}">
+      <span class="emd-kpi-rot">${titulo}</span>
+      <span class="emd-kpi-num">${valor}</span>
+      <span class="emd-kpi-sub">${sub}</span>
+    </button>`;
+
+  // visão por PMO (Operação e Diretoria)
+  let porPmo = '';
+  if (verPmo) {
+    const grupos = pmos.map(nome => {
+      const ps = S.projetos.filter(p => p.pmo_nome === nome);
+      const k = { Enviado:0, Parcial:0, Pendente:0 };
+      ps.forEach(p => k[sit[p.id].st]++);
+      return { nome, ps, k, n: ps.length };
+    }).sort((a, b) => (b.k.Pendente + b.k.Parcial) / b.n - (a.k.Pendente + a.k.Parcial) / a.n || a.nome.localeCompare(b.nome, 'pt-BR'));
+    porPmo = `
+    <details class="emd-bloco" ${S.pmoAberto === false ? '' : 'open'} id="emd-porpmo">
+      <summary><span>Por PMO</span><span class="emd-bloco-sub">quem já enviou ${esc(rotulo(S.mes))}</span><span class="chev">▾</span></summary>
+      <div class="emd-pmos">${grupos.map(g => {
+        const falta = g.ps.filter(p => sit[p.id].st !== 'Enviado');
+        const w = n => g.n ? (n / g.n * 100).toFixed(1) : 0;
+        return `
+        <div class="emd-pmo-linha">
+          <button type="button" class="emd-pmo-nome" data-pmo="${esc(g.nome)}" title="Ver só os projetos de ${esc(g.nome)}"><span class="emd-av">${esc(iniciais(g.nome))}</span>${esc(g.nome)}</button>
+          <div class="emd-pmo-barra"><span class="ok" style="width:${w(g.k.Enviado)}%"></span><span class="warn" style="width:${w(g.k.Parcial)}%"></span><span class="danger" style="width:${w(g.k.Pendente)}%"></span></div>
+          <span class="emd-pmo-num num"><b>${g.k.Enviado}</b>/${g.n} enviados</span>
+          <span class="emd-pmo-falta">${falta.length ? `${g.k.Pendente ? `<span class="pill danger">${g.k.Pendente} pend.</span>` : ''}${g.k.Parcial ? `<span class="pill warn">${g.k.Parcial} parc.</span>` : ''}` : '<span class="pill ok">Tudo enviado</span>'}</span>
+          ${ehOperacao() ? (falta.length && falta.some(p => p.email_pmo) ? `<a class="emd-cobrar" href="${esc(linkCobranca(g.nome, falta, sit))}">✉ Cobrar</a>` : '<span></span>') : ''}
+        </div>`; }).join('')}
+      </div>
+    </details>`;
+  }
+
   c.innerHTML = mostrarAviso() + `
-    <div class="barra"><h2>${esc(rotulo(S.mes))}</h2>
-      <span>${badge('Enviado')} ${cont.Enviado}</span><span>${badge('Parcial')} ${cont.Parcial}</span><span>${badge('Pendente')} ${cont.Pendente}</span></div>
+    ${urgente && (cont.Pendente + cont.Parcial) ? `<div class="emd-alerta-prazo ${pz.nivel}">⏰ <b>${esc(pz.texto.charAt(0).toUpperCase() + pz.texto.slice(1))}</b> para o envio de ${esc(rotulo(S.mes))} (${dataBR(pz.prazo)}). ${cont.Pendente + cont.Parcial} ${cont.Pendente + cont.Parcial === 1 ? 'projeto ainda não foi enviado' : 'projetos ainda não foram enviados'} por completo.</div>` : ''}
+    <div class="emd-kpis">
+      ${tile('todos', 'Projetos no mês', total, `Gasto acumulado informado: <b class="num">${brl(somaGasto)}</b>`, 'neutro')}
+      ${tile('Enviado', 'Enviados', cont.Enviado, `${pct(cont.Enviado)}% dos projetos`, 'ok')}
+      ${tile('Parcial', 'Parciais', cont.Parcial, `${pct(cont.Parcial)}% dos projetos`, 'warn')}
+      ${tile('Pendente', 'Pendentes', cont.Pendente, `${pct(cont.Pendente)}% dos projetos`, 'danger')}
+    </div>
+    <div class="emd-progresso" title="Enviados, parciais e pendentes">
+      <span class="ok" style="width:${pct(cont.Enviado)}%"></span><span class="warn" style="width:${pct(cont.Parcial)}%"></span><span class="danger" style="width:${pct(cont.Pendente)}%"></span>
+    </div>
     ${S.mes !== S.mesAberto && !ehOperacao() ? `<div class="aviso">Este mês não está aberto para envio. Você pode consultar, mas não editar.</div>` : ''}
-    <div class="grade">${S.projetos.map(p => { const s = sit[p.id]; return `
-      <div class="card proj" data-id="${esc(p.id)}">
-        <div style="display:flex;justify-content:space-between;gap:8px"><h3>${esc(p.nome)}</h3>${badge(s.st)}</div>
-        <div class="meta-linha">${esc(p.lei)} · ${esc(p.registro || '')}</div>
-        <div class="meta-linha">PMO: ${esc(p.pmo_nome || '—')}</div>
-        <div class="meta-linha">Itens no mês: ${s.feitos}/${s.total}${s.desvios ? ` · <b style="color:var(--alerta)">${s.desvios} com desvio</b>` : ''} · Gasto: ${s.gasto == null ? 'não enviado' : brl(s.gasto)}</div>
-      </div>`; }).join('')}</div>`;
-  $$('.proj', c).forEach(el => el.onclick = () => { S.projId = el.dataset.id; render(); });
+    ${porPmo}
+    <div class="emd-filtros">
+      <input type="search" id="emd-busca" placeholder="Buscar projeto ou número…" value="${esc(S.busca || '')}">
+      ${verPmo ? `<select id="emd-pmo"><option value="">Todas as PMOs</option>${pmos.map(n => `<option ${S.filtroPmo === n ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>` : ''}
+    </div>
+    <div id="emd-lista"></div>`;
+
+  const historico = p => janela.length > 1 ? `<div class="emd-hist" aria-label="Histórico">${janela.map(m => {
+    const fora = (p.inicio && m < p.inicio.slice(0, 7)) || (p.fim && m > p.fim.slice(0, 7));
+    const st = fora ? null : todas[m][p.id].st;
+    return `<span class="emd-dot ${st ? cls(st) : 'fora'} ${m === S.mes ? 'atual' : ''}" title="${esc(rotulo(m))}: ${st || 'fora do período do projeto'}"></span>`;
+  }).join('')}<span class="emd-hist-rot">${esc(rotulo(janela[0]))}–${esc(rotulo(janela[janela.length - 1]))}</span></div>` : '';
+
+  const desenhaLista = () => {
+    const busca = (S.busca || '').trim().toLowerCase();
+    const ordem = { Pendente:0, Parcial:1, Enviado:2 };
+    const lista = S.projetos.filter(p => {
+      const s = sit[p.id];
+      if (S.filtroSt !== 'todos' && s.st !== S.filtroSt) return false;
+      if (S.filtroPmo && p.pmo_nome !== S.filtroPmo) return false;
+      if (busca && !`${p.nome} ${p.registro || ''} ${p.lei || ''}`.toLowerCase().includes(busca)) return false;
+      return true;
+    }).sort((a, b) => ordem[sit[a.id].st] - ordem[sit[b.id].st] || a.nome.localeCompare(b.nome, 'pt-BR'));
+    $('#emd-lista').innerHTML = lista.length ? `<div class="emd-grade">${lista.map(p => {
+      const s = sit[p.id];
+      const pc = s.total ? Math.round(s.feitos / s.total * 100) : 100;
+      const lancado = lancadoNoPainel(p.painel_project_id, S.mes);
+      const difere = s.gasto != null && lancado != null && Math.abs(Number(s.gasto) - lancado) >= 1;
+      const atrasando = urgente && s.st !== 'Enviado';
+      return `
+      <div class="emd-card ${cls(s.st)} ${atrasando ? 'urgente' : ''}" role="button" tabindex="0" data-id="${esc(p.id)}">
+        <div class="emd-card-topo">
+          <span class="emd-card-nome">${esc(p.nome)}</span>
+          <span class="pill ${cls(s.st)}">${esc(s.st)}</span>
+        </div>
+        <div class="emd-card-lei">${esc(p.lei || '')}${p.registro ? ' · ' + esc(p.registro) : ''}</div>
+        <div class="emd-card-barra">
+          <div class="bar-track"><div class="bar-fill ${cls(s.st)}" style="width:${pc}%"></div></div>
+          <span class="num">${s.feitos}/${s.total} itens</span>
+        </div>
+        <div class="emd-card-pe">
+          <span class="emd-pmo"><span class="emd-av">${esc(iniciais(p.pmo_nome))}</span>${esc(p.pmo_nome || 'Sem PMO')}</span>
+          <span class="emd-gasto ${s.gasto == null ? 'falta' : ''}">${s.gasto == null ? 'Gasto não enviado' : `<span class="num">${brl(s.gasto)}</span>`}</span>
+        </div>
+        ${difere ? `<div class="emd-difere" title="Soma dos lançamentos do Painel até ${esc(rotulo(S.mes))}">≠ No Painel: <b class="num">${brl(lancado)}</b> · diferença <span class="num">${brl(Math.abs(Number(s.gasto) - lancado))}</span></div>` : ''}
+        ${s.desvios ? `<div class="emd-desvio">⚠ ${s.desvios} ${s.desvios === 1 ? 'item com desvio' : 'itens com desvio'}</div>` : ''}
+        <div class="emd-card-rodape">
+          ${historico(p)}
+          ${atrasando ? `<span class="emd-prazo-card">⏰ ${esc(pz.texto)}</span>` : ''}
+          ${ehOperacao() && s.st !== 'Enviado' && p.email_pmo ? `<a class="emd-cobrar" href="${esc(linkCobranca(p.pmo_nome, [p], sit))}" data-parar>✉ Cobrar</a>` : ''}
+        </div>
+      </div>`; }).join('')}</div>` : `<div class="emd-vazio">Nenhum projeto com esse filtro.</div>`;
+    $$('.emd-card', c).forEach(el => {
+      const abrir = ev => { if (ev.target.closest('[data-parar]')) return; S.projId = el.dataset.id; render(); };
+      el.onclick = abrir;
+      el.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); abrir(ev); } };
+    });
+  };
+  desenhaLista();
+  $$('.emd-kpi', c).forEach(b => b.onclick = () => {
+    S.filtroSt = (S.filtroSt === b.dataset.filtro && b.dataset.filtro !== 'todos') ? 'todos' : b.dataset.filtro;
+    $$('.emd-kpi', c).forEach(x => x.classList.toggle('on', x.dataset.filtro === S.filtroSt));
+    desenhaLista();
+  });
+  $('#emd-busca').oninput = e => { S.busca = e.target.value; desenhaLista(); };
+  const selPmo = $('#emd-pmo');
+  if (selPmo) selPmo.onchange = e => { S.filtroPmo = e.target.value; desenhaLista(); };
+  $$('.emd-pmo-nome', c).forEach(b => b.onclick = () => {
+    S.filtroPmo = S.filtroPmo === b.dataset.pmo ? '' : b.dataset.pmo;
+    if (selPmo) selPmo.value = S.filtroPmo;
+    desenhaLista();
+    $('#emd-lista').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  const det = $('#emd-porpmo');
+  if (det) det.ontoggle = () => { S.pmoAberto = det.open; };
 }
 
 // ---------------- registro mensal de um projeto ----------------
@@ -2296,9 +2606,20 @@ async function telaProjeto() {
     </div>
     ${!editar ? `<div class="aviso">${S.papel === 'Diretoria' ? 'Seu acesso é de consulta.' : 'Este mês não está aberto para envio. Para corrigir, abra um chamado.'}</div>` : ''}
     <div class="card">
-      <div class="meta-linha">${esc(p.lei)} · ${esc(p.registro || '')} · ${esc(p.proponente || '')} · PMO: ${esc(p.pmo_nome || '—')}</div>
-      <div class="meta-linha">Período: ${dataBR(p.inicio)} a ${dataBR(p.fim)} ${p.duracao_aprovada ? '· ' + esc(p.duracao_aprovada) : ''} · Base 0: ${brl(p.base0)}</div>
+      <div class="emd-chips">
+        <span class="proj-meta-pill">${esc(p.lei || '—')}${p.registro ? ' · ' + esc(p.registro) : ''}</span>
+        ${p.proponente ? `<span class="proj-meta-pill">${esc(p.proponente)}</span>` : ''}
+        <span class="proj-meta-pill">PMO: ${esc(p.pmo_nome || '—')}</span>
+        <span class="proj-meta-pill">${dataBR(p.inicio)} a ${dataBR(p.fim)}</span>
+        <span class="proj-meta-pill">Base 0: ${brl(p.base0)}</span>
+      </div>
+      ${p.duracao_aprovada ? `<div class="meta-linha" style="margin-top:6px">${esc(p.duracao_aprovada)}</div>` : ''}
       ${p.sobre ? `<details style="margin-top:6px"><summary>Sobre o projeto</summary><div class="aprovado">${esc(p.sobre)}\n\nOnde: ${esc(p.onde || '—')}\nPúblico e meta: ${esc(p.publico_meta || '—')}</div></details>` : ''}
+    </div>
+    <div class="card emd-prog-card" id="emd-prog">
+      <div class="emd-prog-topo"><b id="emd-prog-txt"></b>${(() => { const pz = prazoInfo(S.mes); return pz && pz.aberto && pz.dias >= 0 ? `<span class="emd-envio aberto ${pz.nivel}">⏰ ${esc(pz.texto)} · ${dataBR(pz.prazo)}</span>` : ''; })()}</div>
+      <div class="bar-track"><div class="bar-fill" id="emd-prog-barra"></div></div>
+      <div class="emd-prog-falta" id="emd-prog-falta"></div>
     </div>
     <div class="card" id="gasto">
       <h3 style="margin:0 0 4px">Gasto até o momento</h3>
@@ -2311,21 +2632,59 @@ async function telaProjeto() {
       <label>Observação</label><textarea name="obs" ${dis}>${esc(gasto.observacao || '')}</textarea>
     </div>
     <div class="card">
-      <h3 style="margin:0">Itens aprovados</h3>
+      <div class="emd-itens-cab"><h3 style="margin:0">Itens aprovados</h3>${ativos.length > 1 ? '<button type="button" class="sec emd-mini" id="emd-abrir-todos">Abrir todos</button>' : ''}</div>
       ${ativos.map(i => `
-        <div class="item" data-item="${esc(i.id)}">
-          <h4>${esc(i.tema || i.id)}</h4>
+        <div class="item fechado" data-item="${esc(i.id)}">
+          <div class="item-cab" role="button" tabindex="0"><h4>${esc(i.tema || i.id)}</h4><span class="pill item-st ${clsStatus(regMes(i.id).status)}">${esc(regMes(i.id).status || 'Não preenchido')}</span><span class="chev">▾</span></div>
           <details><summary>O que foi aprovado</summary><div class="aprovado">${esc(i.aprovado_resumo || i.aprovado_texto || '—')}</div></details>
           ${campoItem(i)}
           ${metas.filter(m => m.item_id === i.id).length ? `<div class="metas"><div class="muted" style="font-size:13px;margin-top:8px">Metas deste item</div>${metas.filter(m => m.item_id === i.id).map(campoMeta).join('')}</div>` : ''}
         </div>`).join('') || '<p class="muted">Todos os itens já foram concluídos.</p>'}
       ${fechados.length ? `<details style="margin-top:12px"><summary>${fechados.length} item(ns) concluído(s) em meses anteriores</summary>${fechados.map(i => `<div class="meta-linha">✔ ${esc(i.tema)} — concluído em ${esc(rotulo(concluidoEm(i.id)))}</div>`).join('')}</details>` : ''}
     </div>
-    ${editar ? `<div class="noprint" style="text-align:right"><button class="prim" id="salvar2">Salvar mês</button></div>` : ''}`;
+    ${editar ? `<div class="emd-salvar-barra noprint"><span id="emd-salvar-txt"></span><button class="prim" id="salvar2">Salvar mês</button></div>` : ''}`;
 
   $('#voltar').onclick = () => { S.projId = null; render(); };
+  const atualizaProgresso = () => {
+    const els = $$('.item', c);
+    let feitos = 0; const falta = [];
+    els.forEach(el => {
+      const sel = $(':scope > .linha [name=status]', el);
+      const v = sel ? sel.value : '';
+      if (v) feitos++; else falta.push($('h4', el).textContent);
+      const pill = $('.item-st', el);
+      if (pill) { pill.textContent = v || 'Não preenchido'; pill.className = 'pill item-st ' + clsStatus(v); }
+    });
+    const temGasto = $('#gasto [name=acumulado]').value.trim() !== '';
+    if (!temGasto) falta.push('Gasto acumulado');
+    const tot = els.length + 1, ok = feitos + (temGasto ? 1 : 0);
+    $('#emd-prog-txt').textContent = `${feitos} de ${els.length} ${els.length === 1 ? 'item preenchido' : 'itens preenchidos'} · gasto ${temGasto ? 'preenchido' : 'não preenchido'}`;
+    const barra = $('#emd-prog-barra');
+    barra.style.width = (ok / tot * 100).toFixed(0) + '%';
+    barra.className = 'bar-fill ' + (ok === tot ? 'ok' : ok ? 'warn' : 'danger');
+    $('#emd-prog-falta').innerHTML = falta.length
+      ? `<span class="muted">Para ficar como <b>Enviado</b>, falta:</span> ${falta.map(f => `<span class="emd-falta-tag">${esc(f)}</span>`).join('')}`
+      : `<span class="emd-tudo-ok">✔ Tudo preenchido.${editar ? ' É só salvar.' : ''}</span>`;
+    const st = $('#emd-salvar-txt');
+    if (st) st.textContent = falta.length ? `Falta ${falta.length} ${falta.length === 1 ? 'campo' : 'campos'} para ficar completo` : 'Tudo preenchido';
+  };
+  $$('.item-cab', c).forEach(cab => {
+    const alterna = () => cab.parentNode.classList.toggle('fechado');
+    cab.onclick = alterna;
+    cab.onkeydown = ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); alterna(); } };
+  });
+  const btnTodos = $('#emd-abrir-todos');
+  if (btnTodos) btnTodos.onclick = () => {
+    const abrir = $$('.item.fechado', c).length > 0;
+    $$('.item', c).forEach(el => el.classList.toggle('fechado', !abrir));
+    btnTodos.textContent = abrir ? 'Fechar todos' : 'Abrir todos';
+  };
+  c.addEventListener('change', atualizaProgresso);
+  c.addEventListener('input', ev => { if (ev.target.name === 'acumulado') atualizaProgresso(); });
+  atualizaProgresso();
+  if (editar) { const prim = $$('.item', c).find(el => { const s = $(':scope > .linha [name=status]', el); return s && !s.value; }); if (prim) prim.classList.remove('fechado'); }
   const btnLanc = $('#usar-lancado');
-  if (btnLanc) btnLanc.onclick = () => { $('#gasto [name=acumulado]').value = Number(lancado).toFixed(2); };
+  if (btnLanc) btnLanc.onclick = () => { $('#gasto [name=acumulado]').value = Number(lancado).toFixed(2); atualizaProgresso(); };
   $$('select[name=status], select[name=situacao]', c).forEach(sel => sel.onchange = () => {
     const bloco = sel.closest('.item > .linha') ? sel.closest('.item') : sel.closest('.meta-bloco');
     const just = sel.closest('.meta-bloco') ? $('.just', sel.closest('.meta-bloco')) : $(':scope > .just', sel.closest('.item'));
@@ -2349,6 +2708,7 @@ async function telaProjeto() {
     });
     const g = $('#gasto'); const gAnt = gastos.find(x => x.mes === ant);
     if (gAnt) { const f = $('[name=final]', g); if (!f.value && gAnt.gasto_final_previsto != null) { f.value = gAnt.gasto_final_previsto; n++; } }
+    atualizaProgresso();
     alertaInline(c, n ? `${n} campo(s) preenchido(s) com ${rotulo(ant)}. Revise e salve.` : `Nada para repetir de ${rotulo(ant)}.`);
   };
 
@@ -2358,7 +2718,7 @@ async function telaProjeto() {
     $$('.item', c).forEach(el => {
       const v = name => { const f = $(`:scope > .linha [name=${name}], :scope > [name=${name}], :scope > .just [name=${name}]`, el); return f ? f.value.trim() : ''; };
       const status = v('status'); if (!status) return;
-      if (status === 'Com desvio' && !v('justificativa')) faltas.push($('h4', el).textContent);
+      if (status === 'Com desvio' && !v('justificativa')) { el.classList.remove('fechado'); faltas.push($('h4', el).textContent); }
       linhasItens.push({ projeto_id: p.id, mes: S.mes, item_id: el.dataset.item, status, realizado: v('realizado') || null, numero_realizado: v('numero') === '' ? null : Number(v('numero')), justificativa: v('justificativa') || null, link_evidencia: v('link') || null, enviado_em: agora });
     });
     $$('.meta-bloco', c).forEach(el => {
@@ -2746,14 +3106,22 @@ function render() {
   const abas = [['projetos', ['PMO','Apoio'].includes(S.papel) ? 'Meus projetos' : 'Projetos'], ['semanal','Semanal'], ['chamados','Chamados'], ['relatorio','Relatório']];
   if (ehOperacao()) abas.push(['meses','Meses'], ['importar','Importar planilha']);
   const prazoAberto = (S.meses.find(m => m.mes === S.mesAberto) || {}).prazo_envio;
-  const situacaoMes = S.mesAberto ? `Mês aberto para envio: <b>${esc(rotulo(S.mesAberto))}</b> (até ${dataBR(prazoAberto)})` : 'Nenhum mês aberto para envio agora';
+  const pzA = S.mesAberto ? prazoInfo(S.mesAberto) : null;
+  const situacaoMes = S.mesAberto
+    ? `<span class="emd-envio aberto ${pzA ? pzA.nivel : ''}"><span class="emd-ponto"></span>Envio aberto: <b>${esc(rotulo(S.mesAberto))}</b> · prazo ${dataBR(prazoAberto)}${pzA && pzA.dias >= 0 ? ` · <b>${esc(pzA.texto)}</b>` : ''}</span>`
+    : `<span class="emd-envio">Nenhum mês aberto para envio agora</span>`;
   ROOT.innerHTML = `
     <div class="emdia-topo">
-      <div><div class="emdia-titulo">Brada Em Dia</div><div class="quem">${situacaoMes}</div></div>
+      <div>
+        <h2 class="section-title emd-titulo">Brada Em Dia</h2>
+        <div class="emd-linha-sub">Prestação mensal das PMOs ${situacaoMes}</div>
+      </div>
       <div class="esp"></div>
-      <label for="sel-mes" class="muted" style="margin:0">Mês</label>
-      <select id="sel-mes" style="width:auto">${S.meses.map(m => `<option value="${esc(m.mes)}" ${m.mes === S.mes ? 'selected' : ''}>${esc(m.rotulo)}</option>`).join('')}</select>
-      <span class="quem">${esc(S.papel || 'sem papel')}</span>
+      <div class="emd-mes">
+        <label for="sel-mes">Mês</label>
+        <select id="sel-mes">${S.meses.map(m => `<option value="${esc(m.mes)}" ${m.mes === S.mes ? 'selected' : ''}>${esc(m.rotulo)}</option>`).join('')}</select>
+      </div>
+      <span class="emd-papel">${esc(S.papel || 'sem papel')}</span>
     </div>
     <div class="emdia-sub">${abas.map(([k, t]) => `<button type="button" data-sub="${k}" class="${S.tab === k ? 'on' : ''}">${t}</button>`).join('')}</div>
     <div id="emdia-conteudo"><p class="muted">Carregando…</p></div>`;
