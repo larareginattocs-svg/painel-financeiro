@@ -1353,6 +1353,58 @@
   .pmo-profile-project-row { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
   .pmo-profile-project-artifacts { margin-bottom: 6px; }
   .pmo-profile-artifact { display: flex; justify-content: space-between; gap: 10px; padding-left: 10px; font-size: 13px; }
+
+  /* ================= Brada Em Dia ================= */
+  #emdiaRoot { --emd-ok: var(--good); --emd-alerta: var(--warn); --emd-erro: var(--danger); }
+  #emdiaRoot .emdia-topo { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:8px; }
+  #emdiaRoot .emdia-titulo { font-size:20px; font-weight:700; color:var(--ink); }
+  #emdiaRoot .esp { flex:1; }
+  #emdiaRoot .quem { color:var(--ink-soft); font-size:13px; }
+  #emdiaRoot .emdia-sub { display:flex; gap:4px; flex-wrap:wrap; border-bottom:1px solid var(--border); margin-bottom:16px; padding-bottom:8px; }
+  #emdiaRoot .emdia-sub button { background:none; border:0; padding:8px 12px; border-radius:8px; cursor:pointer; font:inherit; color:var(--ink-soft); }
+  #emdiaRoot .emdia-sub button.on { background:var(--brand-soft); color:var(--brand); font-weight:600; }
+  #emdiaRoot .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:16px; margin-bottom:12px; box-shadow:none; }
+  #emdiaRoot .grade { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; }
+  #emdiaRoot .proj { cursor:pointer; }
+  #emdiaRoot .proj:hover { border-color:var(--brand); }
+  #emdiaRoot .proj h3 { margin:0 0 4px; font-size:16px; color:var(--ink); }
+  #emdiaRoot h2, #emdiaRoot h3, #emdiaRoot h4 { color:var(--ink); }
+  #emdiaRoot .meta-linha { color:var(--ink-soft); font-size:13px; }
+  #emdiaRoot .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; font-weight:600; }
+  #emdiaRoot .b-ok { background:var(--good-soft); color:var(--good); } #emdiaRoot .b-parcial { background:var(--warn-soft); color:var(--warn); }
+  #emdiaRoot .b-pend { background:var(--danger-soft); color:var(--danger); } #emdiaRoot .b-neutro { background:var(--surface-sunken); color:var(--ink-soft); }
+  #emdiaRoot label { display:block; font-size:13px; color:var(--ink-soft); margin:8px 0 4px; }
+  #emdiaRoot input, #emdiaRoot select, #emdiaRoot textarea { font:inherit; padding:8px 10px; border:1px solid var(--border); border-radius:8px; width:100%; background:var(--surface); color:var(--ink); }
+  #emdiaRoot input[type=checkbox] { width:auto; }
+  #emdiaRoot textarea { min-height:64px; resize:vertical; }
+  #emdiaRoot input:disabled, #emdiaRoot select:disabled, #emdiaRoot textarea:disabled { background:var(--surface-sunken); color:var(--ink-soft); }
+  #emdiaRoot .linha { display:flex; gap:12px; flex-wrap:wrap; } #emdiaRoot .linha > * { flex:1; min-width:160px; }
+  #emdiaRoot button.prim { background:var(--brand); color:var(--brand-ink); border:0; padding:10px 16px; border-radius:8px; font:inherit; font-weight:600; cursor:pointer; }
+  #emdiaRoot button.sec { background:var(--surface); color:var(--ink); border:1px solid var(--border); padding:9px 14px; border-radius:8px; font:inherit; cursor:pointer; }
+  #emdiaRoot button:disabled { opacity:.5; cursor:not-allowed; }
+  #emdiaRoot .item { border-top:1px solid var(--border); padding:14px 0; }
+  #emdiaRoot .item:first-of-type { border-top:0; }
+  #emdiaRoot .item h4 { margin:0 0 4px; font-size:15px; }
+  #emdiaRoot .aprovado { white-space:pre-wrap; font-size:13px; color:var(--ink); background:var(--surface-sunken); border:1px solid var(--border); border-radius:8px; padding:8px 10px; margin:6px 0; max-height:160px; overflow:auto; }
+  #emdiaRoot details summary { cursor:pointer; color:var(--gold); font-size:13px; }
+  #emdiaRoot .metas { margin:8px 0 0 12px; padding-left:12px; border-left:3px solid var(--gold-soft); }
+  #emdiaRoot .aviso { padding:10px 12px; border-radius:8px; background:var(--warn-soft); border:1px solid var(--border); font-size:14px; margin-bottom:12px; color:var(--ink); }
+  #emdiaRoot .aviso.erro { background:var(--danger-soft); color:var(--danger); }
+  #emdiaRoot .aviso.sucesso { background:var(--good-soft); color:var(--good); }
+  #emdiaRoot table { width:100%; border-collapse:collapse; font-size:13px; }
+  #emdiaRoot th, #emdiaRoot td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--border); vertical-align:top; color:var(--ink); }
+  #emdiaRoot th { background:var(--surface-sunken); }
+  #emdiaRoot .barra { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:12px; }
+  #emdiaRoot .barra h2 { margin:0; font-size:20px; flex:1; }
+  #emdiaRoot #log { white-space:pre-wrap; font-family:ui-monospace, Menlo, Consolas, monospace; font-size:12px; background:#111827; color:#e5e7eb; padding:12px; border-radius:8px; max-height:320px; overflow:auto; }
+  #emdiaRoot .muted { color:var(--ink-faint); }
+  #emdiaRoot .rel h1 { font-size:20px; } #emdiaRoot .rel h2 { font-size:16px; margin-top:24px; border-bottom:2px solid var(--brand); padding-bottom:4px; }
+  @media print {
+    body.emdia-imprimindo * { visibility:hidden !important; }
+    body.emdia-imprimindo #rel, body.emdia-imprimindo #rel * { visibility:visible !important; }
+    body.emdia-imprimindo #rel { position:absolute; left:0; top:0; width:100%; border:0; background:#fff; }
+    body.emdia-imprimindo #rel, body.emdia-imprimindo #rel * { color:#111 !important; }
+  }
 </style>
 </head>
 <body>
@@ -2081,12 +2133,647 @@
     document.getElementById("summaryCards").innerHTML = html;
   }
 
+
+  // ================= Brada Em Dia (módulo de prestação mensal das PMOs) =================
+  var Emdia = (function () {
+
+const sb = supabase;
+
+const S = { user:null, nome:'', papel:null, mesAberto:null, meses:[], projetos:[], mes:null, tab:'projetos', projId:null, msg:null };
+const STATUS = ['No previsto','Concluído','Com desvio','Não iniciado'];
+const SITUACAO_SEMANA = ['No prazo','Atenção','Atrasado','Concluído'];
+const AJUDA = ['Operação','Prestação de Contas','Diretoria','Marketing'];
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = (sel, el = document) => el.querySelector(sel);
+const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
+const brl = v => v == null || v === '' ? '—' : Number(v).toLocaleString('pt-BR', { style:'currency', currency:'BRL' });
+const dataBR = d => d ? d.slice(0,10).split('-').reverse().join('/') : '—';
+const link = u => u ? (/^https?:\/\//i.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">abrir</a>` : esc(u)) : '—';
+const ehOperacao = () => S.papel === 'Operação';
+const podeEditarMes = () => ehOperacao() || (['PMO','Apoio'].includes(S.papel) && S.mes === S.mesAberto);
+const rotulo = m => (S.meses.find(x => x.mes === m) || {}).rotulo || m;
+const mesAnterior = m => { const i = S.meses.findIndex(x => x.mes === m); return i > 0 ? S.meses[i-1].mes : null; };
+const hojeISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
+const segundaDaSemana = (iso) => { const d = iso ? new Date(iso + 'T12:00:00') : new Date(); const k = (d.getDay() + 6) % 7; d.setDate(d.getDate() - k); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
+
+async function q(promise) { const { data, error } = await promise; if (error) throw new Error(error.message); return data; }
+function aviso(texto, tipo = '') { S.msg = { texto, tipo }; }
+function mostrarAviso() { if (!S.msg) return ''; const m = S.msg; S.msg = null; return `<div class="aviso ${m.tipo}">${esc(m.texto)}</div>`; }
+
+// ---------------- início e login ----------------
+
+
+
+async function carregarBase() {
+  const [papel, mesAberto, meses, projetos, perfil] = await Promise.all([
+    q(sb.rpc('emdia_papel')), q(sb.rpc('emdia_mes_aberto')),
+    q(sb.from('emdia_meses').select('*').order('mes')),
+    q(sb.from('emdia_projetos').select('*').eq('ativo', true).order('nome')),
+    q(sb.from('user_profiles').select('name').eq('id', S.user.id).maybeSingle()),
+  ]);
+  S.papel = papel; S.mesAberto = mesAberto; S.meses = meses; S.projetos = projetos;
+  S.nome = (perfil && perfil.name) || S.user.email;
+  if (!S.mes) {
+    const hoje = hojeISO();
+    const passados = meses.filter(m => m.abre_em <= hoje);
+    S.mes = mesAberto || (passados.length ? passados[passados.length - 1].mes : (meses[0] || {}).mes);
+  }
+}
+
+// ---------------- estrutura ----------------
+
+// ---------------- situação do mês por projeto ----------------
+async function situacaoDoMes(mes, projIds) {
+  const [itens, regsMes, conclAntes, gastos] = await Promise.all([
+    q(sb.from('emdia_itens').select('id,projeto_id').eq('ativo', true).in('projeto_id', projIds)),
+    q(sb.from('emdia_registros_mensais').select('projeto_id,item_id,status').eq('mes', mes).in('projeto_id', projIds)),
+    q(sb.from('emdia_registros_mensais').select('projeto_id,item_id,mes').eq('status', 'Concluído').lt('mes', mes).in('projeto_id', projIds)),
+    q(sb.from('emdia_gastos').select('projeto_id,gasto_acumulado').eq('mes', mes).in('projeto_id', projIds)),
+  ]);
+  const concl = new Set(conclAntes.map(r => r.item_id));
+  const out = {};
+  for (const p of projIds) {
+    const pend = itens.filter(i => i.projeto_id === p && !concl.has(i.id));
+    const regs = regsMes.filter(r => r.projeto_id === p);
+    const feitos = pend.filter(i => regs.some(r => r.item_id === i.id)).length;
+    const gasto = gastos.find(g => g.projeto_id === p);
+    const desvios = regs.filter(r => r.status === 'Com desvio').length;
+    let st = 'Pendente';
+    if (feitos === pend.length && gasto) st = 'Enviado'; else if (feitos > 0 || gasto) st = 'Parcial';
+    out[p] = { total: pend.length, feitos, gasto: gasto ? gasto.gasto_acumulado : null, desvios, st };
+  }
+  return out;
+}
+const badge = st => `<span class="badge ${st === 'Enviado' ? 'b-ok' : st === 'Parcial' ? 'b-parcial' : st === 'Pendente' ? 'b-pend' : 'b-neutro'}">${esc(st)}</span>`;
+
+async function telaProjetos() {
+  const c = $('#emdia-conteudo');
+  if (!S.projetos.length) { c.innerHTML = mostrarAviso() + `<div class="aviso">Nenhum projeto liberado para você ainda.${ehOperacao() ? ' Use "Importar planilha" para trazer os projetos do AppSheet.' : ''}</div>`; return; }
+  const sit = await situacaoDoMes(S.mes, S.projetos.map(p => p.id));
+  const cont = { Enviado:0, Parcial:0, Pendente:0 };
+  Object.values(sit).forEach(s => cont[s.st]++);
+  c.innerHTML = mostrarAviso() + `
+    <div class="barra"><h2>${esc(rotulo(S.mes))}</h2>
+      <span>${badge('Enviado')} ${cont.Enviado}</span><span>${badge('Parcial')} ${cont.Parcial}</span><span>${badge('Pendente')} ${cont.Pendente}</span></div>
+    ${S.mes !== S.mesAberto && !ehOperacao() ? `<div class="aviso">Este mês não está aberto para envio. Você pode consultar, mas não editar.</div>` : ''}
+    <div class="grade">${S.projetos.map(p => { const s = sit[p.id]; return `
+      <div class="card proj" data-id="${esc(p.id)}">
+        <div style="display:flex;justify-content:space-between;gap:8px"><h3>${esc(p.nome)}</h3>${badge(s.st)}</div>
+        <div class="meta-linha">${esc(p.lei)} · ${esc(p.registro || '')}</div>
+        <div class="meta-linha">PMO: ${esc(p.pmo_nome || '—')}</div>
+        <div class="meta-linha">Itens no mês: ${s.feitos}/${s.total}${s.desvios ? ` · <b style="color:var(--alerta)">${s.desvios} com desvio</b>` : ''} · Gasto: ${s.gasto == null ? 'não enviado' : brl(s.gasto)}</div>
+      </div>`; }).join('')}</div>`;
+  $$('.proj', c).forEach(el => el.onclick = () => { S.projId = el.dataset.id; render(); });
+}
+
+// ---------------- registro mensal de um projeto ----------------
+async function telaProjeto() {
+  const c = $('#emdia-conteudo');
+  const p = S.projetos.find(x => x.id === S.projId);
+  if (!p) { S.projId = null; return telaProjetos(); }
+  const [itens, temas, metas, regs, regsMetas, gastos] = await Promise.all([
+    q(sb.from('emdia_itens').select('*').eq('projeto_id', p.id).eq('ativo', true)),
+    q(sb.from('emdia_temas').select('*')),
+    q(sb.from('emdia_metas').select('*').eq('projeto_id', p.id).order('ordem')),
+    q(sb.from('emdia_registros_mensais').select('*').eq('projeto_id', p.id)),
+    q(sb.from('emdia_registros_metas').select('*').eq('projeto_id', p.id)),
+    q(sb.from('emdia_gastos').select('*').eq('projeto_id', p.id).order('mes')),
+  ]);
+  const ordemTema = Object.fromEntries(temas.map(t => [t.id, t.ordem]));
+  const tipoTema = Object.fromEntries(temas.map(t => [t.id, t.tipo_resposta]));
+  itens.sort((a, b) => (ordemTema[a.tema_id] ?? 99) - (ordemTema[b.tema_id] ?? 99) || a.id.localeCompare(b.id));
+  const editar = podeEditarMes();
+  const ant = mesAnterior(S.mes);
+  const concluidoEm = id => (regs.filter(r => r.item_id === id && r.status === 'Concluído' && r.mes < S.mes).map(r => r.mes).sort()[0]);
+  const metaConcluidaEm = id => (regsMetas.filter(r => r.meta_id === id && r.situacao === 'Concluído' && r.mes < S.mes).map(r => r.mes).sort()[0]);
+  const regMes = id => regs.find(r => r.item_id === id && r.mes === S.mes) || {};
+  const regMeta = id => regsMetas.find(r => r.meta_id === id && r.mes === S.mes) || {};
+  const gasto = gastos.find(g => g.mes === S.mes) || {};
+  const gastoAnt = [...gastos].reverse().find(g => g.mes < S.mes);
+  const dis = editar ? '' : 'disabled';
+  const lancado = lancadoNoPainel(p.painel_project_id, S.mes);
+
+  const campoItem = (i) => {
+    const r = regMes(i.id);
+    const numerico = tipoTema[i.tema_id] === 'Número' || i.meta_numerica != null;
+    return `
+      <div class="linha">
+        <div><label>Status</label><select name="status" ${dis}><option value="">—</option>${STATUS.map(s => `<option ${r.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div>
+        ${numerico ? `<div><label>Número realizado${i.meta_numerica != null ? ` (meta: ${esc(i.meta_numerica)})` : ''}</label><input name="numero" type="number" step="any" value="${esc(r.numero_realizado ?? '')}" ${dis}></div>` : ''}
+        <div><label>Link da evidência</label><input name="link" value="${esc(r.link_evidencia || '')}" ${dis} placeholder="https://drive.google.com/..."></div>
+      </div>
+      <label>O que foi realizado até agora</label><textarea name="realizado" ${dis} placeholder="Descreva o que foi feito neste item (ex.: data, local, público). Não é valor em R$.">${esc(r.realizado || '')}</textarea>
+      <div class="just" style="${r.status === 'Com desvio' ? '' : 'display:none'}"><label>Justificativa do desvio (obrigatória)</label><textarea name="justificativa" ${dis}>${esc(r.justificativa || '')}</textarea></div>`;
+  };
+
+  const campoMeta = (m) => {
+    const concl = metaConcluidaEm(m.id);
+    if (concl) return `<div class="meta-linha">✔ <b>${esc(m.meta)}</b> — concluída em ${esc(rotulo(concl))}</div>`;
+    const r = regMeta(m.id);
+    return `
+      <div class="meta-bloco" data-meta="${esc(m.id)}" style="margin:10px 0">
+        <div><b>${esc(m.meta)}</b> <span class="muted">· previsto: ${esc(m.previsto || '—')}</span></div>
+        <div class="linha">
+          <div><label>Situação</label><select name="situacao" ${dis}><option value="">—</option>${STATUS.map(s => `<option ${r.situacao === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div>
+          <div><label>Quantidade realizada</label><input name="qtd" type="number" step="any" value="${esc(r.quantidade_realizada ?? '')}" ${dis}></div>
+          <div><label>Beneficiários atendidos</label><input name="benef" type="number" step="any" value="${esc(r.beneficiarios ?? '')}" ${dis}></div>
+          <div><label>Link da evidência</label><input name="link" value="${esc(r.link_evidencia || '')}" ${dis}></div>
+        </div>
+        <label>O que aconteceu</label><textarea name="oque" ${dis}>${esc(r.o_que_aconteceu || '')}</textarea>
+        <div class="just" style="${r.situacao === 'Com desvio' ? '' : 'display:none'}"><label>Justificativa do desvio (obrigatória)</label><textarea name="justificativa" ${dis}>${esc(r.justificativa || '')}</textarea></div>
+      </div>`;
+  };
+
+  const ativos = itens.filter(i => !concluidoEm(i.id));
+  const fechados = itens.filter(i => concluidoEm(i.id));
+  c.innerHTML = mostrarAviso() + `
+    <div class="barra noprint">
+      <button class="sec" id="voltar">← Projetos</button>
+      <h2>${esc(p.nome)} · ${esc(rotulo(S.mes))}</h2>
+      ${editar && ant ? `<button class="sec" id="repetir">Repetir ${esc(rotulo(ant))} nos campos vazios</button>` : ''}
+      ${editar ? `<button class="prim" id="salvar">Salvar mês</button>` : ''}
+    </div>
+    ${!editar ? `<div class="aviso">${S.papel === 'Diretoria' ? 'Seu acesso é de consulta.' : 'Este mês não está aberto para envio. Para corrigir, abra um chamado.'}</div>` : ''}
+    <div class="card">
+      <div class="meta-linha">${esc(p.lei)} · ${esc(p.registro || '')} · ${esc(p.proponente || '')} · PMO: ${esc(p.pmo_nome || '—')}</div>
+      <div class="meta-linha">Período: ${dataBR(p.inicio)} a ${dataBR(p.fim)} ${p.duracao_aprovada ? '· ' + esc(p.duracao_aprovada) : ''} · Base 0: ${brl(p.base0)}</div>
+      ${p.sobre ? `<details style="margin-top:6px"><summary>Sobre o projeto</summary><div class="aprovado">${esc(p.sobre)}\n\nOnde: ${esc(p.onde || '—')}\nPúblico e meta: ${esc(p.publico_meta || '—')}</div></details>` : ''}
+    </div>
+    <div class="card" id="gasto">
+      <h3 style="margin:0 0 4px">Gasto até o momento</h3>
+      <div class="meta-linha">Base 0: ${brl(p.base0)}${gastoAnt ? ` · último enviado (${esc(rotulo(gastoAnt.mes))}): ${brl(gastoAnt.gasto_acumulado)}` : ''}</div>
+      ${lancado != null ? `<div class="meta-linha">Lançado no Painel até ${esc(rotulo(S.mes))}: <b>${brl(lancado)}</b>${editar ? ' <button type="button" class="sec" id="usar-lancado" style="padding:3px 10px;margin-left:6px">Usar este valor</button>' : ''}</div>` : ''}
+      <div class="linha">
+        <div><label>Gasto acumulado (R$)</label><input name="acumulado" type="number" step="0.01" value="${esc(gasto.gasto_acumulado ?? '')}" ${dis}></div>
+        <div><label>Gasto final previsto (R$)</label><input name="final" type="number" step="0.01" value="${esc(gasto.gasto_final_previsto ?? '')}" ${dis}></div>
+      </div>
+      <label>Observação</label><textarea name="obs" ${dis}>${esc(gasto.observacao || '')}</textarea>
+    </div>
+    <div class="card">
+      <h3 style="margin:0">Itens aprovados</h3>
+      ${ativos.map(i => `
+        <div class="item" data-item="${esc(i.id)}">
+          <h4>${esc(i.tema || i.id)}</h4>
+          <details><summary>O que foi aprovado</summary><div class="aprovado">${esc(i.aprovado_resumo || i.aprovado_texto || '—')}</div></details>
+          ${campoItem(i)}
+          ${metas.filter(m => m.item_id === i.id).length ? `<div class="metas"><div class="muted" style="font-size:13px;margin-top:8px">Metas deste item</div>${metas.filter(m => m.item_id === i.id).map(campoMeta).join('')}</div>` : ''}
+        </div>`).join('') || '<p class="muted">Todos os itens já foram concluídos.</p>'}
+      ${fechados.length ? `<details style="margin-top:12px"><summary>${fechados.length} item(ns) concluído(s) em meses anteriores</summary>${fechados.map(i => `<div class="meta-linha">✔ ${esc(i.tema)} — concluído em ${esc(rotulo(concluidoEm(i.id)))}</div>`).join('')}</details>` : ''}
+    </div>
+    ${editar ? `<div class="noprint" style="text-align:right"><button class="prim" id="salvar2">Salvar mês</button></div>` : ''}`;
+
+  $('#voltar').onclick = () => { S.projId = null; render(); };
+  const btnLanc = $('#usar-lancado');
+  if (btnLanc) btnLanc.onclick = () => { $('#gasto [name=acumulado]').value = Number(lancado).toFixed(2); };
+  $$('select[name=status], select[name=situacao]', c).forEach(sel => sel.onchange = () => {
+    const bloco = sel.closest('.item > .linha') ? sel.closest('.item') : sel.closest('.meta-bloco');
+    const just = sel.closest('.meta-bloco') ? $('.just', sel.closest('.meta-bloco')) : $(':scope > .just', sel.closest('.item'));
+    if (just) just.style.display = sel.value === 'Com desvio' ? '' : 'none';
+  });
+  if (!editar) return;
+
+  const btnRep = $('#repetir');
+  if (btnRep) btnRep.onclick = () => {
+    let n = 0;
+    $$('.item', c).forEach(el => {
+      const r = regs.find(x => x.item_id === el.dataset.item && x.mes === ant); if (!r) return;
+      const set = (name, v) => { const f = $(`:scope > .linha [name=${name}], :scope > [name=${name}], :scope > .just [name=${name}]`, el); if (f && !f.value && v != null && v !== '') { f.value = v; n++; } };
+      set('status', r.status === 'Concluído' ? '' : r.status); set('realizado', r.realizado); set('numero', r.numero_realizado); set('link', r.link_evidencia); set('justificativa', r.justificativa);
+      const s = $(':scope > .linha [name=status]', el); if (s) s.onchange && s.onchange();
+    });
+    $$('.meta-bloco', c).forEach(el => {
+      const r = regsMetas.find(x => x.meta_id === el.dataset.meta && x.mes === ant); if (!r) return;
+      const set = (name, v) => { const f = $(`[name=${name}]`, el); if (f && !f.value && v != null && v !== '') { f.value = v; n++; } };
+      set('situacao', r.situacao === 'Concluído' ? '' : r.situacao); set('qtd', r.quantidade_realizada); set('benef', r.beneficiarios); set('link', r.link_evidencia); set('oque', r.o_que_aconteceu); set('justificativa', r.justificativa);
+    });
+    const g = $('#gasto'); const gAnt = gastos.find(x => x.mes === ant);
+    if (gAnt) { const f = $('[name=final]', g); if (!f.value && gAnt.gasto_final_previsto != null) { f.value = gAnt.gasto_final_previsto; n++; } }
+    alertaInline(c, n ? `${n} campo(s) preenchido(s) com ${rotulo(ant)}. Revise e salve.` : `Nada para repetir de ${rotulo(ant)}.`);
+  };
+
+  const salvar = async () => {
+    const agora = new Date().toISOString();
+    const linhasItens = [], linhasMetas = [], faltas = [];
+    $$('.item', c).forEach(el => {
+      const v = name => { const f = $(`:scope > .linha [name=${name}], :scope > [name=${name}], :scope > .just [name=${name}]`, el); return f ? f.value.trim() : ''; };
+      const status = v('status'); if (!status) return;
+      if (status === 'Com desvio' && !v('justificativa')) faltas.push($('h4', el).textContent);
+      linhasItens.push({ projeto_id: p.id, mes: S.mes, item_id: el.dataset.item, status, realizado: v('realizado') || null, numero_realizado: v('numero') === '' ? null : Number(v('numero')), justificativa: v('justificativa') || null, link_evidencia: v('link') || null, enviado_em: agora });
+    });
+    $$('.meta-bloco', c).forEach(el => {
+      const v = name => ($(`[name=${name}]`, el) || {}).value?.trim() || '';
+      const situacao = v('situacao'); if (!situacao) return;
+      if (situacao === 'Com desvio' && !v('justificativa')) faltas.push($('b', el).textContent);
+      linhasMetas.push({ projeto_id: p.id, mes: S.mes, meta_id: el.dataset.meta, situacao, quantidade_realizada: v('qtd') === '' ? null : Number(v('qtd')), beneficiarios: v('benef') === '' ? null : Number(v('benef')), o_que_aconteceu: v('oque') || null, justificativa: v('justificativa') || null, link_evidencia: v('link') || null, enviado_em: agora });
+    });
+    if (faltas.length) return alertaInline(c, 'Falta a justificativa do desvio em: ' + faltas.join('; '), 'erro');
+    const g = $('#gasto'); const acum = $('[name=acumulado]', g).value.trim();
+    try {
+      if (linhasItens.length) await q(sb.from('emdia_registros_mensais').upsert(linhasItens, { onConflict: 'projeto_id,mes,item_id' }));
+      if (linhasMetas.length) await q(sb.from('emdia_registros_metas').upsert(linhasMetas, { onConflict: 'mes,meta_id' }));
+      if (acum !== '') await q(sb.from('emdia_gastos').upsert({ projeto_id: p.id, mes: S.mes, gasto_acumulado: Number(acum), gasto_final_previsto: $('[name=final]', g).value === '' ? null : Number($('[name=final]', g).value), observacao: $('[name=obs]', g).value.trim() || null, enviado_em: agora }, { onConflict: 'projeto_id,mes' }));
+      aviso(`Salvo: ${linhasItens.length} item(ns), ${linhasMetas.length} meta(s)${acum !== '' ? ' e o gasto' : ''}.`, 'sucesso');
+      render();
+    } catch (e) { alertaInline(c, 'Não foi possível salvar: ' + e.message, 'erro'); }
+  };
+  $('#salvar').onclick = salvar; $('#salvar2').onclick = salvar;
+}
+
+function alertaInline(c, texto, tipo = '') {
+  let a = $('#aviso-inline', c);
+  if (!a) { a = document.createElement('div'); a.id = 'aviso-inline'; c.prepend(a); }
+  a.className = 'aviso ' + tipo; a.textContent = texto; window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ---------------- semanal ----------------
+async function telaSemanal() {
+  const c = $('#emdia-conteudo');
+  if (!S.projetos.length) { c.innerHTML = '<div class="aviso">Nenhum projeto liberado.</div>'; return; }
+  S.semProj = S.semProj || S.projetos[0].id; S.semana = S.semana || segundaDaSemana();
+  const podeSem = ehOperacao() || ['PMO','Apoio'].includes(S.papel);
+  const [reg, historico] = await Promise.all([
+    q(sb.from('emdia_registros_semanais').select('*').eq('projeto_id', S.semProj).eq('semana', S.semana).maybeSingle()),
+    q(sb.from('emdia_registros_semanais').select('*').eq('projeto_id', S.semProj).order('semana', { ascending: false }).limit(8)),
+  ]);
+  const r = reg || {}; const dis = podeSem ? '' : 'disabled';
+  c.innerHTML = mostrarAviso() + `
+    <div class="barra"><h2>Registro semanal</h2></div>
+    <div class="card">
+      <div class="linha">
+        <div><label>Projeto</label><select id="sem-proj">${S.projetos.map(p => `<option value="${esc(p.id)}" ${p.id === S.semProj ? 'selected' : ''}>${esc(p.nome)}</option>`).join('')}</select></div>
+        <div><label>Semana (segunda-feira)</label><input id="sem-data" type="date" value="${esc(S.semana)}"></div>
+      </div>
+      <p class="muted" style="font-size:13px">Prazo: sexta-feira até 23h59.</p>
+      <form id="f-sem">
+        <div class="linha">
+          <div><label>Situação</label><select name="situacao" required ${dis}><option value="">—</option>${SITUACAO_SEMANA.map(s => `<option ${r.situacao === s ? 'selected' : ''}>${s}</option>`).join('')}</select></div>
+          <div><label>Meta em risco?</label><select name="risco" ${dis}><option value="nao">Não</option><option value="sim" ${r.meta_em_risco ? 'selected' : ''}>Sim</option></select></div>
+          <div><label style="display:flex;gap:6px;align-items:center;margin-top:30px"><input type="checkbox" name="sem_mudancas" style="width:auto" ${r.sem_mudancas ? 'checked' : ''} ${dis}> Sem mudanças nesta semana</label></div>
+        </div>
+        <label>O que aconteceu</label><textarea name="oque" ${dis}>${esc(r.o_que_aconteceu || '')}</textarea>
+        <label>Pontos de atenção</label><textarea name="atencao" ${dis}>${esc(r.pontos_atencao || '')}</textarea>
+        <label>Precisa de ajuda de</label>
+        <div class="linha">${AJUDA.map(a => `<label style="display:flex;gap:6px;align-items:center;margin:0"><input type="checkbox" name="ajuda" value="${a}" style="width:auto" ${(r.precisa_ajuda_de || []).includes(a) ? 'checked' : ''} ${dis}> ${a}</label>`).join('')}</div>
+        <div class="linha">
+          <div><label>Próximo marco</label><input name="marco" value="${esc(r.proximo_marco || '')}" ${dis}></div>
+          <div><label>Data do próximo marco</label><input name="data_marco" type="date" value="${esc(r.data_proximo_marco || '')}" ${dis}></div>
+        </div>
+        <div class="linha">
+          <div><label>Gasto até o momento (R$)</label><input name="gasto" type="number" step="0.01" value="${esc(r.gasto_ate_momento ?? '')}" ${dis}></div>
+          <div><label>Gasto final previsto (R$)</label><input name="final" type="number" step="0.01" value="${esc(r.gasto_final_previsto ?? '')}" ${dis}></div>
+          <div><label>Foto ou anexo (link)</label><input name="anexo" value="${esc(r.anexo || '')}" ${dis}></div>
+        </div>
+        ${podeSem ? '<div style="margin-top:14px"><button class="prim" type="submit">Salvar semana</button></div>' : ''}
+      </form>
+    </div>
+    <div class="card"><h3 style="margin-top:0">Últimas semanas</h3>
+      <table><tr><th>Semana</th><th>Situação</th><th>O que aconteceu</th><th>Ajuda</th><th>Próximo marco</th></tr>
+      ${historico.map(h => `<tr><td>${dataBR(h.semana)}</td><td>${esc(h.situacao)}</td><td>${esc(h.o_que_aconteceu || '')}</td><td>${esc((h.precisa_ajuda_de || []).join(', ') || '—')}</td><td>${esc(h.proximo_marco || '')} ${h.data_proximo_marco ? '(' + dataBR(h.data_proximo_marco) + ')' : ''}</td></tr>`).join('') || '<tr><td colspan="5" class="muted">Sem registros.</td></tr>'}
+      </table></div>`;
+  $('#sem-proj').onchange = e => { S.semProj = e.target.value; render(); };
+  $('#sem-data').onchange = e => { S.semana = segundaDaSemana(e.target.value); render(); };
+  $('#f-sem').onsubmit = async ev => {
+    ev.preventDefault();
+    const f = new FormData(ev.target); const num = k => f.get(k) === '' || f.get(k) == null ? null : Number(f.get(k));
+    try {
+      await q(sb.from('emdia_registros_semanais').upsert({
+        projeto_id: S.semProj, semana: S.semana, situacao: f.get('situacao'), meta_em_risco: f.get('risco') === 'sim', sem_mudancas: !!f.get('sem_mudancas'),
+        o_que_aconteceu: f.get('oque').trim() || null, pontos_atencao: f.get('atencao').trim() || null, precisa_ajuda_de: f.getAll('ajuda'),
+        proximo_marco: f.get('marco').trim() || null, data_proximo_marco: f.get('data_marco') || null, gasto_ate_momento: num('gasto'), gasto_final_previsto: num('final'),
+        anexo: f.get('anexo').trim() || null, enviado_em: new Date().toISOString() }, { onConflict: 'projeto_id,semana' }));
+      aviso('Semana salva.', 'sucesso'); render();
+    } catch (e) { alertaInline(c, 'Não foi possível salvar: ' + e.message, 'erro'); }
+  };
+}
+
+// ---------------- chamados ----------------
+async function telaChamados() {
+  const c = $('#emdia-conteudo');
+  const chamados = await q(sb.from('emdia_chamados').select('*').order('aberto_em', { ascending: false }));
+  const nomeProj = id => (S.projetos.find(p => p.id === id) || {}).nome || id;
+  const podeAbrir = ehOperacao() || ['PMO','Apoio'].includes(S.papel);
+  c.innerHTML = mostrarAviso() + `
+    <div class="barra"><h2>Chamados</h2></div>
+    ${podeAbrir && S.projetos.length ? `<div class="card"><h3 style="margin-top:0">Abrir chamado</h3>
+      <form id="f-ch">
+        <div class="linha">
+          <div><label>Projeto</label><select name="projeto" id="ch-proj" required>${S.projetos.map(p => `<option value="${esc(p.id)}">${esc(p.nome)}</option>`).join('')}</select></div>
+          <div><label>Item (opcional)</label><select name="item" id="ch-item"><option value="">—</option></select></div>
+          <div><label>Tipo</label><select name="tipo">${['Dado do projeto errado','Correção de mês fechado','Dúvida','Outro'].map(t => `<option>${t}</option>`).join('')}</select></div>
+        </div>
+        <label>Descrição</label><textarea name="descricao" required></textarea>
+        <label>Anexo (link)</label><input name="anexo">
+        <div style="margin-top:12px"><button class="prim" type="submit">Abrir chamado</button></div>
+      </form></div>` : ''}
+    <div class="card"><table>
+      <tr><th>Aberto em</th><th>Projeto</th><th>Tipo</th><th>Descrição</th><th>Status</th><th>Resposta</th>${ehOperacao() ? '<th></th>' : ''}</tr>
+      ${chamados.map(ch => `<tr data-id="${esc(ch.id)}">
+        <td>${dataBR(ch.aberto_em)}<div class="muted">${esc(ch.aberto_por || '')}</div></td><td>${esc(nomeProj(ch.projeto_id))}<div class="muted">${esc(ch.item_id || '')}</div></td><td>${esc(ch.tipo)}</td>
+        <td>${esc(ch.descricao)}${ch.anexo ? '<br>' + link(ch.anexo) : ''}</td>
+        <td>${ehOperacao() ? `<select name="status">${['Aberto','Em andamento','Resolvido'].map(s => `<option ${ch.status === s ? 'selected' : ''}>${s}</option>`).join('')}</select>` : esc(ch.status)}</td>
+        <td>${ehOperacao() ? `<textarea name="resposta">${esc(ch.resposta || '')}</textarea>` : esc(ch.resposta || '—')}</td>
+        ${ehOperacao() ? '<td><button class="sec salvar-ch">Salvar</button></td>' : ''}</tr>`).join('') || '<tr><td colspan="7" class="muted">Nenhum chamado.</td></tr>'}
+    </table></div>`;
+  const carregarItens = async () => {
+    const sel = $('#ch-item'); if (!sel) return;
+    const itens = await q(sb.from('emdia_itens').select('id,tema').eq('projeto_id', $('#ch-proj').value).eq('ativo', true));
+    sel.innerHTML = '<option value="">—</option>' + itens.map(i => `<option value="${esc(i.id)}">${esc(i.tema)}</option>`).join('');
+  };
+  if ($('#f-ch')) {
+    $('#ch-proj').onchange = carregarItens; carregarItens();
+    $('#f-ch').onsubmit = async ev => {
+      ev.preventDefault(); const f = new FormData(ev.target);
+      try { await q(sb.from('emdia_chamados').insert({ projeto_id: f.get('projeto'), item_id: f.get('item') || null, tipo: f.get('tipo'), descricao: f.get('descricao').trim(), anexo: f.get('anexo').trim() || null }));
+        aviso('Chamado aberto.', 'sucesso'); render(); } catch (e) { alertaInline(c, e.message, 'erro'); }
+    };
+  }
+  $$('.salvar-ch', c).forEach(b => b.onclick = async () => {
+    const tr = b.closest('tr'); const st = $('[name=status]', tr).value;
+    try { await q(sb.from('emdia_chamados').update({ status: st, resposta: $('[name=resposta]', tr).value.trim() || null, resolvido_em: st === 'Resolvido' ? new Date().toISOString() : null }).eq('id', tr.dataset.id));
+      aviso('Chamado atualizado.', 'sucesso'); render(); } catch (e) { alertaInline(c, e.message, 'erro'); }
+  });
+}
+
+// ---------------- relatório ----------------
+async function telaRelatorio() {
+  const c = $('#emdia-conteudo');
+  c.innerHTML = `
+    <div class="barra noprint"><h2>Relatório de ${esc(rotulo(S.mes))}</h2><button class="sec" id="todos">Marcar todos</button><button class="sec" id="nenhum">Desmarcar</button><button class="prim" id="gerar">Gerar</button><button class="sec" id="imprimir">Imprimir / salvar PDF</button></div>
+    <div class="card noprint"><div class="grade" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">${S.projetos.map(p => `<label style="display:flex;gap:6px;align-items:center;margin:0;color:var(--tinta)"><input type="checkbox" class="rel-p" value="${esc(p.id)}" checked style="width:auto"> ${esc(p.nome)}</label>`).join('')}</div></div>
+    <div id="rel" class="card rel"><p class="muted">Escolha os projetos e clique em Gerar.</p></div>`;
+  $('#todos').onclick = () => $$('.rel-p').forEach(x => x.checked = true);
+  $('#nenhum').onclick = () => $$('.rel-p').forEach(x => x.checked = false);
+  $('#imprimir').onclick = () => { document.body.classList.add('emdia-imprimindo'); window.print(); setTimeout(() => document.body.classList.remove('emdia-imprimindo'), 500); };
+  $('#gerar').onclick = async () => {
+    const ids = $$('.rel-p').filter(x => x.checked).map(x => x.value); if (!ids.length) return;
+    $('#rel').innerHTML = '<p class="muted">Gerando…</p>';
+    const [sit, itens, temas, metas, regs, regsMetas, gastos] = await Promise.all([
+      situacaoDoMes(S.mes, ids),
+      q(sb.from('emdia_itens').select('*').in('projeto_id', ids).eq('ativo', true)),
+      q(sb.from('emdia_temas').select('*')),
+      q(sb.from('emdia_metas').select('*').in('projeto_id', ids).order('ordem')),
+      q(sb.from('emdia_registros_mensais').select('*').in('projeto_id', ids).lte('mes', S.mes)),
+      q(sb.from('emdia_registros_metas').select('*').in('projeto_id', ids).lte('mes', S.mes)),
+      q(sb.from('emdia_gastos').select('*').in('projeto_id', ids).eq('mes', S.mes)),
+    ]);
+    const ordemTema = Object.fromEntries(temas.map(t => [t.id, t.ordem]));
+    const projs = S.projetos.filter(p => ids.includes(p.id));
+    const cont = { Enviado:0, Parcial:0, Pendente:0 }; projs.forEach(p => cont[sit[p.id].st]++);
+    let html = `<h1>Brada Em Dia · Relatório de ${esc(rotulo(S.mes))}</h1>
+      <p class="muted">Gerado em ${new Date().toLocaleString('pt-BR')} · ${projs.length} projeto(s): ${cont.Enviado} enviados, ${cont.Parcial} parciais, ${cont.Pendente} pendentes. Gastos informados pelas PMOs.</p>
+      <table><tr><th>Projeto</th><th>PMO</th><th>Situação</th><th>Itens</th><th>Desvios</th><th>Gasto acumulado</th><th>Base 0</th><th>% da Base 0</th></tr>
+      ${projs.map(p => { const s = sit[p.id]; const pct = s.gasto != null && p.base0 ? (100 * s.gasto / p.base0).toFixed(1).replace('.', ',') + '%' : '—';
+        return `<tr><td>${esc(p.nome)}</td><td>${esc(p.pmo_nome || '')}</td><td>${badge(s.st)}</td><td>${s.feitos}/${s.total}</td><td>${s.desvios || '-'}</td><td>${s.gasto == null ? '-' : brl(s.gasto)}</td><td>${brl(p.base0)}</td><td>${pct}</td></tr>`; }).join('')}</table>`;
+    for (const p of projs) {
+      const its = itens.filter(i => i.projeto_id === p.id).sort((a, b) => (ordemTema[a.tema_id] ?? 99) - (ordemTema[b.tema_id] ?? 99));
+      const g = gastos.find(x => x.projeto_id === p.id);
+      html += `<div class="projeto-rel"><h2>${esc(p.nome)}</h2>
+        <p class="muted">${esc(p.lei)} · ${esc(p.registro || '')} · PMO: ${esc(p.pmo_nome || '')} · Gasto acumulado: ${g ? brl(g.gasto_acumulado) : 'não enviado'}${g && g.gasto_final_previsto != null ? ' · Final previsto: ' + brl(g.gasto_final_previsto) : ''}</p>
+        <table><tr><th>Item</th><th>Status</th><th>O que foi realizado</th><th>Justificativa</th><th>Evidência</th></tr>
+        ${its.map(i => { const r = regs.find(x => x.item_id === i.id && x.mes === S.mes); const ca = regs.filter(x => x.item_id === i.id && x.status === 'Concluído' && x.mes < S.mes).map(x => x.mes).sort()[0];
+          if (!r && ca) return `<tr><td>${esc(i.tema)}</td><td>Concluído em ${esc(rotulo(ca))}</td><td colspan="3" class="muted">—</td></tr>`;
+          return `<tr><td>${esc(i.tema)}</td><td>${esc(r ? r.status : 'Não enviado')}</td><td>${esc(r && r.realizado || '-')}${r && r.numero_realizado != null ? ` (${esc(r.numero_realizado)})` : ''}</td><td>${esc(r && r.justificativa || '-')}</td><td>${link(r && r.link_evidencia)}</td></tr>`; }).join('')}
+        </table>`;
+      const ms = metas.filter(m => m.projeto_id === p.id);
+      if (ms.length) html += `<table style="margin-top:8px"><tr><th>Meta</th><th>Previsto</th><th>Situação</th><th>Realizado</th><th>Evidência</th></tr>
+        ${ms.map(m => { const r = regsMetas.find(x => x.meta_id === m.id && x.mes === S.mes); const ca = regsMetas.filter(x => x.meta_id === m.id && x.situacao === 'Concluído' && x.mes < S.mes).map(x => x.mes).sort()[0];
+          return `<tr><td>${esc(m.meta)}</td><td>${esc(m.previsto || '-')}</td><td>${r ? esc(r.situacao) : ca ? 'Concluída em ' + esc(rotulo(ca)) : 'Não enviada'}</td><td>${r ? esc([r.quantidade_realizada != null ? 'Qtd: ' + r.quantidade_realizada : '', r.beneficiarios != null ? 'Benef.: ' + r.beneficiarios : '', r.o_que_aconteceu || ''].filter(Boolean).join(' · ') || '-') : '-'}</td><td>${link(r && r.link_evidencia)}</td></tr>`; }).join('')}</table>`;
+      html += '</div>';
+    }
+    $('#rel').innerHTML = html;
+  };
+}
+
+// ---------------- meses ----------------
+async function telaMeses() {
+  const c = $('#emdia-conteudo');
+  c.innerHTML = mostrarAviso() + `
+    <div class="barra"><h2>Meses e prazos</h2></div>
+    <div class="aviso">A PMO só consegue enviar e editar o mês cuja janela (abre em → prazo) contém a data de hoje. Para antecipar um mês, mude a data de abertura.</div>
+    <div class="card"><table><tr><th>Mês</th><th>Rótulo</th><th>Abre em</th><th>Prazo de envio</th><th></th></tr>
+      ${S.meses.map(m => `<tr data-mes="${esc(m.mes)}"><td>${esc(m.mes)}${m.mes === S.mesAberto ? ' <span class="badge b-ok">aberto</span>' : ''}</td><td><input name="rotulo" value="${esc(m.rotulo)}"></td><td><input type="date" name="abre" value="${esc(m.abre_em)}"></td><td><input type="date" name="prazo" value="${esc(m.prazo_envio)}"></td><td><button class="sec salvar-mes">Salvar</button></td></tr>`).join('')}
+      <tr data-novo="1"><td><input name="mes" placeholder="2028-01"></td><td><input name="rotulo" placeholder="jan/28"></td><td><input type="date" name="abre"></td><td><input type="date" name="prazo"></td><td><button class="sec salvar-mes">Adicionar</button></td></tr>
+    </table></div>`;
+  $$('.salvar-mes', c).forEach(b => b.onclick = async () => {
+    const tr = b.closest('tr'); const v = n => $(`[name=${n}]`, tr).value.trim();
+    const linha = { mes: tr.dataset.mes || v('mes'), rotulo: v('rotulo'), abre_em: v('abre'), prazo_envio: v('prazo') };
+    try { await q(sb.from('emdia_meses').upsert(linha, { onConflict: 'mes' })); await carregarBase(); aviso('Mês salvo.', 'sucesso'); render(); }
+    catch (e) { alertaInline(c, e.message, 'erro'); }
+  });
+}
+
+// ---------------- importação da planilha do AppSheet ----------------
+async function telaImportar() {
+  const c = $('#emdia-conteudo');
+  c.innerHTML = `
+    <div class="barra"><h2>Importar planilha do AppSheet</h2></div>
+    <div class="card">
+      <p>Baixe a planilha <b>Prestacao_Mensal_Base_do_App</b> do Drive em Excel (Arquivo → Fazer download → .xlsx) e escolha o arquivo abaixo.</p>
+      <ul class="muted" style="font-size:14px">
+        <li>Projetos, temas, itens, metas e registros são criados ou atualizados pelo código de cada um.</li>
+        <li>Se o mesmo item tiver mais de um envio no mesmo mês, fica o mais recente.</li>
+        <li>Meses e usuários que já existem aqui não são alterados.</li>
+        <li>Pode ser rodada de novo durante o ciclo em paralelo para trazer o que entrou no AppSheet.</li>
+      </ul>
+      <input type="file" id="arq" accept=".xlsx">
+      <div style="margin-top:12px"><button class="prim" id="btn-imp">Importar</button></div>
+    </div>
+    <div id="log" style="display:none"></div>`;
+  $('#btn-imp').onclick = async () => {
+    const f = $('#arq').files[0]; if (!f) return;
+    const log = $('#log'); log.style.display = ''; log.textContent = '';
+    const escreve = t => { log.textContent += t + '\n'; log.scrollTop = log.scrollHeight; };
+    $('#btn-imp').disabled = true;
+    try { await importarPlanilha(await f.arrayBuffer(), escreve); await carregarBase(); escreve('\nPronto. Abra a aba Projetos para conferir.'); }
+    catch (e) { escreve('\nERRO: ' + e.message); }
+    $('#btn-imp').disabled = false;
+  };
+}
+
+const pad = n => String(n).padStart(2, '0');
+// datas do Excel chegam como número de série; convertidas sem fuso, exatamente como estão na planilha
+const deSerie = v => typeof v === 'number' ? new Date(Math.round((v - 25569) * 86400) * 1000) : null;
+const soData = v => { const d = deSerie(v); if (d) return `${d.getUTCFullYear()}-${pad(d.getUTCMonth()+1)}-${pad(d.getUTCDate())}`; return v ? String(v).slice(0, 10) : null; };
+const carimbo = v => { const d = deSerie(v); return d ? `${soData(v)}T${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}:${pad(d.getUTCSeconds())}-03:00` : null; };
+const txt = v => v == null || String(v).trim() === '' ? null : String(v);
+const numero = v => v == null || v === '' || isNaN(Number(v)) ? null : Number(v);
+const minusc = v => txt(v) ? String(v).trim().toLowerCase() : null;
+const normal = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+const digitos = s => String(s || '').replace(/\D/g, '');
+
+function lerAba(wb, nome) {
+  const ws = wb.Sheets[nome]; if (!ws) throw new Error('A planilha não tem a aba "' + nome + '"');
+  return XLSX.utils.sheet_to_json(ws, { defval: null, raw: true }).filter(r => Object.values(r).some(v => v !== null && v !== ''));
+}
+
+function maisRecente(linhas, chave, quando) {
+  const m = new Map(); let descartadas = 0;
+  for (const r of linhas) {
+    const k = chave(r); const atual = m.get(k);
+    if (!atual) { m.set(k, r); continue; }
+    descartadas++;
+    if ((r[quando] || 0) > (atual[quando] || 0)) m.set(k, r);
+  }
+  return { linhas: [...m.values()], descartadas };
+}
+
+function mesmaAbertura(mes) {
+  if (mes === '2026-12') return '2026-12-21';
+  let [y, mo] = mes.split('-').map(Number); if (mo === 12) { y++; mo = 1; } else mo++;
+  return `${y}-${pad(mo)}-01`;
+}
+
+async function enviar(tabela, linhas, onConflict, escreve, ignoreDuplicates = false) {
+  for (let i = 0; i < linhas.length; i += 200) {
+    const { error } = await sb.from(tabela).upsert(linhas.slice(i, i + 200), { onConflict, ignoreDuplicates });
+    if (error) throw new Error(`${tabela}: ${error.message}`);
+  }
+  escreve(`${tabela}: ${linhas.length} linha(s)`);
+}
+
+function montarImportacao(wb, painelProjetos, perfis) {
+  const projetosPlan = lerAba(wb, 'Projetos');
+  const vincula = (r) => {
+    const d = digitos(r['Nº de registro']);
+    let p = d.length >= 5 ? painelProjetos.find(x => digitos(x.numero) === d) : null;
+    if (!p) p = painelProjetos.find(x => normal(x.nome).startsWith(normal(r['Nome do projeto'])) || normal(r['Nome do projeto']).startsWith(normal(x.nome).replace(/\d+$/, '')) && normal(x.nome).replace(/\d+$/, '').length > 6);
+    return p ? p.id : null;
+  };
+  const out = {};
+  out.temas = lerAba(wb, 'Temas por lei').map(r => ({ id: r['ID tema'], lei: r['Lei'], ordem: Number(r['Ordem'] || 0), tema: r['Tema (pergunta do formulário)'], tipo_resposta: r['Tipo de resposta'] || 'Texto' }));
+  out.projetos = projetosPlan.map(r => ({ id: r['ID projeto'], nome: r['Nome do projeto'], lei: r['Lei'], registro: txt(r['Nº de registro']), proponente: txt(r['Proponente']), inicio: soData(r['Início']), fim: soData(r['Fim']),
+    duracao_aprovada: txt(r['Duração aprovada (artefato)']), fonte_datas: txt(r['Fonte das datas']), pmo_nome: txt(r['PMO responsável']), email_pmo: minusc(r['E-mail PMO']), email_apoio: minusc(r['E-mail apoio']),
+    fonte_aprovado: txt(r['Fonte do aprovado']), link_fonte: txt(r['Link do documento-fonte']), base0: numero(r['Base 0 (R$)']), sobre: txt(r['Sobre o projeto']), onde: txt(r['Onde acontece']), publico_meta: txt(r['Público e meta']), painel_project_id: vincula(r) }));
+  const item = (r, ativo) => ({ id: r['ID item'], projeto_id: r['ID projeto'], tema_id: txt(r['ID tema']), tema: txt(r['Tema']), aprovado_texto: txt(r['Aprovado (texto do documento-fonte)']), aprovado_resumo: txt(r['Aprovado (resumo)']), meta_numerica: numero(r['Meta numérica']), fonte: txt(r['Fonte']), observacao: txt(r['Observação']), ativo });
+  const aprov = lerAba(wb, 'Itens aprovados'); const idsAprov = new Set(aprov.map(r => r['ID item']));
+  out.itens = aprov.map(r => item(r, true)).concat(lerAba(wb, 'Itens removidos').filter(r => !idsAprov.has(r['ID item'])).map(r => item(r, false)));
+  out.grupos = lerAba(wb, 'Grupos de metas').map(r => ({ id: r['ID grupo'], item_id: r['ID item'], projeto_id: r['ID projeto'], ordem: Number(r['Ordem'] || 1), grupo: r['Grupo'] }));
+  out.metas = lerAba(wb, 'Metas do item').map(r => ({ id: r['ID meta'], item_id: r['ID item'], projeto_id: r['ID projeto'], grupo_id: txt(r['ID grupo']), grupo: txt(r['Grupo']), ordem: Number(r['Ordem'] || 1), meta: r['Meta'], previsto: txt(r['Previsto']) }));
+  out.meses = lerAba(wb, 'Meses').map(r => ({ mes: String(r['Mês de referência']), rotulo: r['Rótulo'], abre_em: mesmaAbertura(String(r['Mês de referência'])), prazo_envio: soData(r['Prazo de envio']), relatorio_gerado_em: carimbo(r['Gerado em']) }));
+  const primeiro = s => normal(String(s || '').split(' ')[0]);
+  out.usuarios = lerAba(wb, 'Usuários').map(r => {
+    const email = minusc(r['E-mail']);
+    const pf = perfis.find(p => p.email && p.email.toLowerCase() === email) || (perfis.filter(p => primeiro(p.name) === primeiro(r['Nome'])).length === 1 ? perfis.find(p => primeiro(p.name) === primeiro(r['Nome'])) : null);
+    const ve = r['Vê quais projetos'];
+    return { email, nome: r['Nome'], papel: r['Papel'], ve_todos: ve === 'Todos', user_id: pf ? pf.id : null, observacao: [txt(r['Observação']), ['Todos','Os seus projetos'].includes(ve) ? null : txt(ve)].filter(Boolean).join(' · ') || null };
+  });
+  const rm = maisRecente(lerAba(wb, 'Registros mensais'), r => `${r['ID projeto']}|${r['Mês de referência']}|${r['ID item']}`, 'Enviado em');
+  out.descartadas = rm.descartadas;
+  out.regsMensais = rm.linhas.map(r => ({ id: r['ID registro'], projeto_id: r['ID projeto'], mes: String(r['Mês de referência']), item_id: r['ID item'], status: r['Status'], realizado: txt(r['Realizado (acumulado até o mês)']), numero_realizado: numero(r['Número realizado']), justificativa: txt(r['Justificativa do desvio']), evidencia: txt(r['Evidência']), link_evidencia: txt(r['Link da evidência']), enviado_por: minusc(r['Enviado por']), enviado_em: carimbo(r['Enviado em']) || new Date().toISOString() }));
+  const rme = maisRecente(lerAba(wb, 'Registros de metas'), r => `${r['Mês de referência']}|${r['ID meta']}`, 'Enviado em');
+  out.descartadas += rme.descartadas;
+  out.regsMetas = rme.linhas.map(r => ({ id: r['ID registro meta'], projeto_id: r['ID projeto'], mes: String(r['Mês de referência']), meta_id: r['ID meta'], situacao: r['Situação'], quantidade_realizada: numero(r['Quantidade realizada']), beneficiarios: numero(r['Beneficiários atendidos']), o_que_aconteceu: txt(r['O que aconteceu']), justificativa: txt(r['Justificativa do desvio']), link_evidencia: txt(r['Link da evidência']), enviado_em: carimbo(r['Enviado em']) || new Date().toISOString() }));
+  const gm = maisRecente(lerAba(wb, 'Gastos mensais'), r => `${r['ID projeto']}|${r['Mês de referência']}`, 'Enviado em');
+  out.descartadas += gm.descartadas;
+  out.gastos = gm.linhas.filter(r => numero(r['Gasto acumulado (R$)']) != null).map(r => ({ id: r['ID gasto'], projeto_id: r['ID projeto'], mes: String(r['Mês de referência']), gasto_acumulado: numero(r['Gasto acumulado (R$)']), gasto_final_previsto: numero(r['Gasto final previsto (R$)']), observacao: txt(r['Observação']), enviado_por: minusc(r['Enviado por']), enviado_em: carimbo(r['Enviado em']) || new Date().toISOString() }));
+  const sem = maisRecente(lerAba(wb, 'Registros semanais'), r => `${r['ID projeto']}|${soData(r['Semana'])}`, 'Enviado em');
+  out.descartadas += sem.descartadas;
+  out.semanais = sem.linhas.map(r => ({ id: r['ID semanal'], projeto_id: r['ID projeto'], semana: soData(r['Semana']), situacao: r['Situação'], o_que_aconteceu: txt(r['O que aconteceu']), pontos_atencao: txt(r['Pontos de atenção']), meta_em_risco: r['Meta em risco'] === 'Sim',
+    precisa_ajuda_de: String(r['Precisa de ajuda de'] || '').split(',').map(s => s.trim()).filter(s => s && s !== 'Ninguém'), proximo_marco: txt(r['Próximo marco']), data_proximo_marco: soData(r['Data do próximo marco']), anexo: txt(r['Foto ou anexo']),
+    sem_mudancas: r['Sem mudanças'] === true || String(r['Sem mudanças']).toLowerCase() === 'true', gasto_ate_momento: numero(r['Gasto até o momento']), gasto_final_previsto: numero(r['Gasto final previsto']), enviado_por: minusc(r['Enviado por']), enviado_em: carimbo(r['Enviado em']) || new Date().toISOString() }));
+  out.chamados = lerAba(wb, 'Chamados').map(r => ({ id: r['ID chamado'], projeto_id: r['ID projeto'], item_id: txt(r['ID item']), tipo: r['Tipo'] || 'Outro', descricao: r['Descrição'] || '-', anexo: txt(r['Anexo']), status: r['Status'] || 'Aberto', resposta: txt(r['Resposta']), aberto_por: minusc(r['Aberto por']), aberto_em: carimbo(r['Aberto em']) || new Date().toISOString(), resolvido_em: carimbo(r['Resolvido em']) }));
+  return out;
+}
+
+async function importarPlanilha(buffer, escreve) {
+  await carregarXLSX();
+  const wb = XLSX.read(buffer, { type: 'array' });
+  escreve('Planilha lida: ' + wb.SheetNames.join(', '));
+  const painel = (await q(sb.from('projects').select('id, project'))).map(p => ({ id: p.id, nome: (p.project || {}).name, numero: (p.project || {}).projectNumber }));
+  const perfis = await q(sb.from('user_profiles').select('id, name, email'));
+  const d = montarImportacao(wb, painel, perfis);
+  escreve(`Projetos ligados ao Painel: ${d.projetos.filter(p => p.painel_project_id).length} de ${d.projetos.length}`);
+  escreve(`Envios repetidos descartados (fica o mais recente): ${d.descartadas}`);
+  await enviar('emdia_temas', d.temas, 'id', escreve);
+  await enviar('emdia_projetos', d.projetos, 'id', escreve);
+  await enviar('emdia_itens', d.itens, 'id', escreve);
+  await enviar('emdia_grupos_metas', d.grupos, 'id', escreve);
+  await enviar('emdia_metas', d.metas, 'id', escreve);
+  await enviar('emdia_meses', d.meses, 'mes', escreve, true);
+  await enviar('emdia_usuarios', d.usuarios, 'email', escreve, true);
+  await enviar('emdia_registros_mensais', d.regsMensais, 'projeto_id,mes,item_id', escreve);
+  await enviar('emdia_registros_metas', d.regsMetas, 'mes,meta_id', escreve);
+  await enviar('emdia_gastos', d.gastos, 'projeto_id,mes', escreve);
+  await enviar('emdia_registros_semanais', d.semanais, 'projeto_id,semana', escreve);
+  await enviar('emdia_chamados', d.chamados, 'id', escreve);
+}
+
+
+
+
+let ROOT = null;
+
+function carregarXLSX() {
+  if (window.XLSX) return Promise.resolve();
+  return new Promise((ok, falha) => {
+    const s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';
+    s.onload = ok; s.onerror = () => falha(new Error('Não foi possível carregar a leitura de Excel.'));
+    document.head.appendChild(s);
+  });
+}
+
+// soma dos lançamentos do Painel até o fim do mês (para comparar com o gasto informado)
+function lancadoNoPainel(painelId, mes) {
+  if (!painelId) return null;
+  const proj = (state.projects || []).find(x => x.id === painelId);
+  if (!proj || !Array.isArray(proj.entries)) return null;
+  let total = 0, achou = false;
+  proj.entries.forEach(e => {
+    const ref = e.refMonth || (e.date ? String(e.date).slice(0, 7) : '');
+    if (ref && ref <= mes) { total += Number(e.amount) || 0; achou = true; }
+  });
+  return achou ? total : null;
+}
+
+async function montar(root) {
+  ROOT = root;
+  if (!S.carregado) {
+    ROOT.innerHTML = '<p class="muted">Carregando o Brada Em Dia…</p>';
+    try {
+      const { data } = await sb.auth.getUser();
+      S.user = data.user;
+      await carregarBase();
+      S.carregado = true;
+    } catch (e) { ROOT.innerHTML = `<div class="aviso erro">Erro ao carregar o Brada Em Dia: ${esc(e.message)}</div>`; return; }
+  }
+  render();
+}
+
+function render() {
+  if (!ROOT) return;
+  const abas = [['projetos', ['PMO','Apoio'].includes(S.papel) ? 'Meus projetos' : 'Projetos'], ['semanal','Semanal'], ['chamados','Chamados'], ['relatorio','Relatório']];
+  if (ehOperacao()) abas.push(['meses','Meses'], ['importar','Importar planilha']);
+  const prazoAberto = (S.meses.find(m => m.mes === S.mesAberto) || {}).prazo_envio;
+  const situacaoMes = S.mesAberto ? `Mês aberto para envio: <b>${esc(rotulo(S.mesAberto))}</b> (até ${dataBR(prazoAberto)})` : 'Nenhum mês aberto para envio agora';
+  ROOT.innerHTML = `
+    <div class="emdia-topo">
+      <div><div class="emdia-titulo">Brada Em Dia</div><div class="quem">${situacaoMes}</div></div>
+      <div class="esp"></div>
+      <label for="sel-mes" class="muted" style="margin:0">Mês</label>
+      <select id="sel-mes" style="width:auto">${S.meses.map(m => `<option value="${esc(m.mes)}" ${m.mes === S.mes ? 'selected' : ''}>${esc(m.rotulo)}</option>`).join('')}</select>
+      <span class="quem">${esc(S.papel || 'sem papel')}</span>
+    </div>
+    <div class="emdia-sub">${abas.map(([k, t]) => `<button type="button" data-sub="${k}" class="${S.tab === k ? 'on' : ''}">${t}</button>`).join('')}</div>
+    <div id="emdia-conteudo"><p class="muted">Carregando…</p></div>`;
+  $('#sel-mes', ROOT).onchange = e => { S.mes = e.target.value; render(); };
+  $$('.emdia-sub button', ROOT).forEach(b => b.onclick = () => { S.tab = b.dataset.sub; S.projId = null; render(); });
+  if (!S.papel) { $('#emdia-conteudo').innerHTML = `<div class="aviso erro">Seu login ainda não tem acesso ao Brada Em Dia. Fale com a Operação.</div>`; return; }
+  const telas = { projetos: S.projId ? telaProjeto : telaProjetos, semanal: telaSemanal, chamados: telaChamados, relatorio: telaRelatorio, meses: telaMeses, importar: telaImportar };
+  (telas[S.tab] || telaProjetos)().catch(e => { $('#emdia-conteudo').innerHTML = `<div class="aviso erro">${esc(e.message)}</div>`; });
+}
+
+return { montar: montar, render: render, _S: S };
+  })();
+
   function renderTabs() {
     var html = "";
     html += tabButton("resumo", "Resumo", null, "📊");
     html += tabButton("fornecedores", "Fornecedores", null, "🏷️");
     html += tabButton("pessoas", "Recursos Humanos", null, "🧑‍💼");
     html += tabButton("pmos", "Painel de PMOs", null, "🧭");
+    html += tabButton("emdia", "Brada Em Dia", null, "🗓️");
     if (isAdmin()) html += tabButton("usuarios", "Usuários", null, "🔐");
     html += '<div class="tabs-section-label">Projetos</div>';
     state.projects.forEach(function (p) {
@@ -2109,9 +2796,15 @@
     html += renderFornecedoresPanel();
     html += renderPessoasPanel();
     html += renderPmoPanel();
+    html += '<div class="panel' + (activeTab === "emdia" ? " active" : "") + '" data-panel="emdia"><div id="emdiaRoot"></div></div>';
     if (isAdmin()) html += renderUsuariosPanel();
     state.projects.forEach(function (p) { html += renderProjectPanel(p); });
+    var emdiaMontado = document.getElementById("emdiaRoot");
     document.getElementById("panels").innerHTML = html;
+    if (emdiaMontado && emdiaMontado.getAttribute("data-montado")) {
+      var vaga = document.getElementById("emdiaRoot");
+      if (vaga) vaga.parentNode.replaceChild(emdiaMontado, vaga);
+    }
   }
 
   function deadlineBannerHtml(p, name) {
@@ -3808,6 +4501,13 @@
     renderTabs();
     renderPanels();
     bindPanelEvents();
+    if (activeTab === "emdia") {
+      var emdiaRoot = document.getElementById("emdiaRoot");
+      if (emdiaRoot && !emdiaRoot.getAttribute("data-montado")) {
+        emdiaRoot.setAttribute("data-montado", "1");
+        Emdia.montar(emdiaRoot);
+      }
+    }
     refreshPmoResponsavelOptions();
   }
 
@@ -6379,7 +7079,7 @@
       if (e && e.unauthorized) { showLoginScreen(); return; }
       showToast("Erro ao carregar dados salvos.", true);
     }
-    var knownTabs = ["resumo", "fornecedores", "pessoas", "pmos", "usuarios"];
+    var knownTabs = ["resumo", "fornecedores", "pessoas", "pmos", "emdia", "usuarios"];
     var stillValid = knownTabs.indexOf(activeTab) !== -1 || state.projects.some(function (p) { return p.id === activeTab; });
     if (!stillValid || (activeTab === "usuarios" && !isAdmin())) {
       activeTab = "resumo";
